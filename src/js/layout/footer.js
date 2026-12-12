@@ -283,15 +283,15 @@ const footerMarkup = `
 `;
 
 export function renderFooter() {
-   const footerElement = document.querySelector("#site-footer");
+  const footerElement = document.querySelector("#site-footer");
 
-   if (!footerElement) {
-      return;
-   }
+  if (!footerElement) {
+    return;
+  }
 
-   if (footerElement.hasChildNodes()) {
-      return;
-   }
+  if (footerElement.hasChildNodes()) {
+    return;
+  }
 
-   footerElement.insertAdjacentHTML("afterbegin", footerMarkup);
+  footerElement.insertAdjacentHTML("afterbegin", footerMarkup);
 }
