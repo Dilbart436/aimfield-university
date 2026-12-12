@@ -31,7 +31,6 @@ const AUTH_MODES = {
     toggleButton: "Create an account",
     forgotPassword: true,
   },
-
   signup: {
     title: "Create Your Account",
     description: "Join AIMFIELD University and start your learning journey.",
@@ -57,17 +56,17 @@ export function initAuthModal() {
   const authModal = document.querySelector(".js-auth-modal");
 
   const authElements = {
-    //  Modal Controls
+    // Modal Controls
     authTriggers: document.querySelectorAll(".js-auth-trigger"),
     closeButton: document.querySelector(".js-auth-close"),
     overlay: document.querySelector(".js-auth-overlay"),
-    //  Form
+    // Form
     authForm: document.querySelector(".js-auth-form"),
     emailInput: document.querySelector(".js-email-input"),
     passwordInput: document.querySelector(".js-password-input"),
     passwordToggle: document.querySelector(".js-password-toggle"),
     passwordIcon: document.querySelector(".js-password-toggle i"),
-    //  Actions
+    // Actions
     forgotPasswordLink: document.querySelector(".js-forgot-password"),
     modeToggle: document.querySelector(".js-mode-toggle"),
     // Dynamic Content
@@ -75,7 +74,7 @@ export function initAuthModal() {
     authDescription: document.querySelector(".js-auth-description"),
     authSubmit: document.querySelector(".js-auth-submit"),
     authSwitchText: document.querySelector(".js-auth-switch-text"),
-    //  Errors
+    // Errors
     emailError: document.querySelector(".js-email-error"),
     passwordError: document.querySelector(".js-password-error"),
   };
@@ -93,6 +92,9 @@ export function initAuthModal() {
   authElements.authTriggers.forEach((trigger) => {
     trigger.addEventListener("click", () => {
       activeTrigger = trigger;
+
+      document.dispatchEvent(new CustomEvent("auth-modal:opening"));
+
       openModal(authModal, authElements);
     });
   });
@@ -106,7 +108,7 @@ export function initAuthModal() {
   });
 
   document.addEventListener("keydown", (event) => {
-    handleKeydown(event, authModal);
+    handleKeyDown(event, authModal);
   });
 
   authElements.passwordToggle.addEventListener("click", () => {
@@ -151,12 +153,19 @@ function closeModal(authModal) {
   document.body.classList.remove("body--no-scroll");
 
   if (activeTrigger) {
-    activeTrigger.focus();
+    const isMobileNavTrigger = activeTrigger.closest(".nav__list");
+
+    if (isMobileNavTrigger) {
+      document.querySelector(".js-nav-toggle")?.focus();
+    } else {
+      activeTrigger.focus();
+    }
+
     activeTrigger = null;
   }
 }
 
-function handleKeydown(event, authModal) {
+function handleKeyDown(event, authModal) {
   if (event.key === "Escape") {
     closeModal(authModal);
     return;
@@ -167,26 +176,8 @@ function handleKeydown(event, authModal) {
   }
 }
 
-function togglePasswordVisibility(authElements) {
-  const isPasswordHidden = authElements.passwordInput.type === "password";
-
-  if (isPasswordHidden) {
-    authElements.passwordInput.type = "text";
-    authElements.passwordToggle.setAttribute("aria-label", "Hide password");
-    authElements.passwordToggle.setAttribute("aria-pressed", "true");
-    authElements.passwordIcon.classList.replace("fa-eye", "fa-eye-slash");
-    return;
-  }
-
-  authElements.passwordInput.type = "password";
-  authElements.passwordToggle.setAttribute("aria-label", "Show password");
-  authElements.passwordToggle.setAttribute("aria-pressed", "false");
-  authElements.passwordIcon.classList.replace("fa-eye-slash", "fa-eye");
-}
-
 function updateAuthMode(mode, authElements) {
   const authMode = AUTH_MODES[mode];
-
   authElements.authTitle.textContent = authMode.title;
   authElements.authDescription.textContent = authMode.description;
   authElements.authSubmit.textContent = authMode.submitButton;
@@ -211,6 +202,23 @@ function handleModeToggle(authElements) {
   const mode = authElements.modeToggle.dataset.mode;
 
   updateAuthMode(mode, authElements);
+}
+
+function togglePasswordVisibility(authElements) {
+  const isPasswordHidden = authElements.passwordInput.type === "password";
+
+  if (isPasswordHidden) {
+    authElements.passwordInput.type = "text";
+    authElements.passwordToggle.setAttribute("aria-label", "Hide password");
+    authElements.passwordToggle.setAttribute("aria-pressed", "true");
+    authElements.passwordIcon.classList.replace("fa-eye", "fa-eye-slash");
+    return;
+  }
+
+  authElements.passwordInput.type = "password";
+  authElements.passwordToggle.setAttribute("aria-label", "Show password");
+  authElements.passwordToggle.setAttribute("aria-pressed", "false");
+  authElements.passwordIcon.classList.replace("fa-eye-slash", "fa-eye");
 }
 
 function handleFormSubmit(event, authElements) {
@@ -243,7 +251,7 @@ function validateForm(email, password) {
     return {
       isValid: false,
       field: "email",
-      message: "Email is required.",
+      message: "Email is required",
     };
   }
 
@@ -260,7 +268,7 @@ function validateForm(email, password) {
     return {
       isValid: false,
       field: "password",
-      message: "Password is required.",
+      message: "Password is required",
     };
   }
 
@@ -305,11 +313,10 @@ function clearFieldError(field, authElements) {
 }
 
 function trapFocus(event, authModal) {
-  // Get all focusable elements inside the modal.
+  // Get focusable elements inside the modal.
   const focusableElements = authModal.querySelectorAll(
     "button, input, a[href]",
   );
-
   const firstFocusableElement = focusableElements[0];
   const lastFocusableElement = focusableElements[focusableElements.length - 1];
 
