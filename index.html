@@ -1,1049 +1,1129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <!-- Googgle Fonts -->
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Googgle Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-      rel="stylesheet">
-   <title>AIMFIELD University</title>
-</head>
+      rel="stylesheet"
+    />
+    <title>AIMFIELD University</title>
+  </head>
 
-<body>
+  <body>
+    <!-- Header -->
+    <header class="header" id="site-header"></header>
 
-  <!-- Header -->
-   <header class="header" id="site-header"></header>
-
-   <main class="main">
-
+    <main class="main">
       <!-- Hero -->
       <section class="hero" aria-labelledby="hero-title">
-         <div class="container">
+        <div class="container">
+          <div class="hero__layout">
+            <div class="hero__content">
+              <span class="hero__eyebrow"> Shape Your Future </span>
 
-            <div class="hero__layout">
-               <div class="hero__content">
-                  <span class="hero__eyebrow">
-                     Shape Your Future
-                  </span>
+              <h1 class="hero__title" id="hero-title">
+                Learn Without Limits at Aimfield University
+              </h1>
 
-                  <h1 class="hero__title" id="hero-title">
-                     Learn Without Limits at Aimfield University
-                  </h1>
+              <p class="hero__description">
+                Build real-world skills, explore modern programs, and prepare
+                for a successful career.
+              </p>
 
-                  <p class="hero__description">
-                     Build real-world skills, explore modern programs,
-                     and prepare for a successful career.
-                  </p>
+              <!-- Hero actions -->
+              <div class="hero__actions">
+                <a
+                  class="hero__button hero__button--primary"
+                  href="pages/admissions/"
+                >
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                  <span>Apply Now</span>
+                </a>
 
-                  <!-- Hero actions -->
-                  <div class="hero__actions">
-                     <a class="hero__button hero__button--primary"
-                        href="pages/admissions/">
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                        <span>Apply Now</span>
-                     </a>
-
-                     <a class="hero__button hero__button--secondary"
-                        href="pages/programs/">
-                        <i class="fa-regular fa-image" aria-hidden="true"></i>
-                        <span>Explore Programs</span>
-                     </a>
-                  </div>
-               </div>
-               <div class="hero__media">
-                  <div class="hero__slider swiper">
-                     <div class="swiper-wrapper">
-
-                        <article class="hero__slide swiper-slide">
-                           <div class="hero__illustration">
-                              <img class="hero__image"
-                                   src="/img/hero/hero-students.jpg"
-                                   alt="Students studying together at Aimfield University">
-                           </div>
-                        </article>
-
-                        <article class="hero__slide swiper-slide">
-                           <div class="hero__illustration">
-                              <img class="hero__image"
-                                   src="/img/hero/hero-campus.jpg"
-                                   alt="Modern campus learning environment at Aimfield University">
-                           </div>
-                        </article>
-
-                        <article class="hero__slide swiper-slide">
-                           <div class="hero__illustration">
-                              <img class="hero__image"
-                                   src="/img/hero/hero-graduation.jpg"
-                                   alt="Graduation celebration at Aimfield University">
-                           </div>
-                        </article>
-
-                     </div>
-                  </div>
-                  <button class="hero__navigation hero__navigation--prev"
-                          type="button"
-                          aria-label="Previous slide">
-                     <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
-                  </button>
-
-                  <button class="hero__navigation hero__navigation--next"
-                          type="button"
-                          aria-label="Next slide">
-                     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
-                  </button>
-
-                  <div class="hero__pagination swiper-pagination"></div>
-               </div>
+                <a
+                  class="hero__button hero__button--secondary"
+                  href="pages/programs/"
+                >
+                  <i class="fa-regular fa-image" aria-hidden="true"></i>
+                  <span>Explore Programs</span>
+                </a>
+              </div>
             </div>
+            <div class="hero__media">
+              <div class="hero__slider swiper">
+                <div class="swiper-wrapper">
+                  <article class="hero__slide swiper-slide">
+                    <div class="hero__illustration">
+                      <img
+                        class="hero__image"
+                        src="/img/hero/hero-students.webp"
+                        alt="Students studying together at Aimfield University"
+                      />
+                    </div>
+                  </article>
 
-         </div>
+                  <article class="hero__slide swiper-slide">
+                    <div class="hero__illustration">
+                      <img
+                        class="hero__image"
+                        src="/img/hero/hero-campus.webp"
+                        alt="Modern campus learning environment at Aimfield University"
+                      />
+                    </div>
+                  </article>
+
+                  <article class="hero__slide swiper-slide">
+                    <div class="hero__illustration">
+                      <img
+                        class="hero__image"
+                        src="/img/hero/hero-graduation.webp"
+                        alt="Graduation celebration at Aimfield University"
+                      />
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <button
+                class="hero__navigation hero__navigation--prev"
+                type="button"
+                aria-label="Previous slide"
+              >
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+              </button>
+
+              <button
+                class="hero__navigation hero__navigation--next"
+                type="button"
+                aria-label="Next slide"
+              >
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+              </button>
+
+              <div class="hero__pagination swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- Search -->
       <section class="search" aria-label="Program search">
-         <div class="container">
+        <div class="container">
+          <form class="search__form" action="#">
+            <!-- Search Input Group -->
+            <div class="search__input-group">
+              <i
+                class="fa-solid fa-magnifying-glass search__icon"
+                aria-hidden="true"
+              ></i>
 
-            <form class="search__form" action="#">
-               <!-- Search Input Group -->
-               <div class="search__input-group">
-                  <i class="fa-solid fa-magnifying-glass search__icon" aria-hidden="true"></i>
+              <input
+                class="search__input"
+                type="search"
+                name="search"
+                placeholder="Search programs, departments, events..."
+                aria-label="Search programs"
+              />
 
-                  <input class="search__input"
-                        type="search"
-                        name="search"
-                        placeholder="Search programs, departments, events..."
-                        aria-label="Search programs" />
+              <button
+                class="search__button"
+                type="submit"
+                aria-label="Submit search"
+              >
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              </button>
+            </div>
+            <!-- Search Categories -->
+            <div class="search__categories">
+              <a class="search__category" href="pages/departments/science/">
+                <i class="fa-solid fa-flask" aria-hidden="true"></i>
+                <span>Science</span>
+              </a>
 
-                  <button class="search__button"
-                        type="submit"
-                        aria-label="Submit search">
-                     <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                  </button>
-               </div>
-               <!-- Search Categories -->
-               <div class="search__categories">
-                  <a class="search__category" href="pages/departments/science/">
-                     <i class="fa-solid fa-flask" aria-hidden="true"></i>
-                     <span>Science</span>
-                  </a>
+              <a class="search__category" href="pages/departments/commerce/">
+                <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                <span>Commerce</span>
+              </a>
 
-                  <a class="search__category" href="pages/departments/commerce/">
-                     <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                     <span>Commerce</span>
-                  </a>
+              <a class="search__category" href="pages/departments/arts/">
+                <i class="fa-solid fa-palette" aria-hidden="true"></i>
+                <span>Arts</span>
+              </a>
 
-                  <a class="search__category" href="pages/departments/arts/">
-                     <i class="fa-solid fa-palette" aria-hidden="true"></i>
-                     <span>Arts</span>
-                  </a>
+              <a class="search__category" href="pages/departments/engineering/">
+                <i class="fa-solid fa-gear" aria-hidden="true"></i>
+                <span>Engineering</span>
+              </a>
 
-                  <a class="search__category" href="pages/departments/engineering/">
-                     <i class="fa-solid fa-gear" aria-hidden="true"></i>
-                     <span>Engineering</span>
-                  </a>
+              <a class="search__category" href="pages/departments/law/">
+                <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                <span>Law</span>
+              </a>
 
-                  <a class="search__category" href="pages/departments/law/">
-                     <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-                     <span>Law</span>
-                  </a>
-
-                  <a class="search__category" href="pages/departments/">
-                     <i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
-                     <span>More</span>
-                  </a>
-               </div>
-            </form>
-
-         </div>
+              <a class="search__category" href="pages/departments/">
+                <i class="fa-solid fa-ellipsis" aria-hidden="true"></i>
+                <span>More</span>
+              </a>
+            </div>
+          </form>
+        </div>
       </section>
 
       <!-- Featured Programs -->
       <section class="featured-programs">
-         <div class="container">
+        <div class="container">
+          <div class="featured-programs__top">
+            <div class="featured-programs__intro">
+              <h2 class="featured-programs__title">Featured Programs</h2>
+              <p class="featured-programs__description">
+                Discover our most popular programs across streams
+              </p>
+            </div>
+            <a href="pages/programs/" class="featured-programs__view-all">
+              View All Programs
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
 
-            <div class="featured-programs__top">
-               <div class="featured-programs__intro">
-                  <h2 class="featured-programs__title">
-                     Featured Programs
-                  </h2>
-                  <p class="featured-programs__description">
-                     Discover our most popular programs across streams
-                  </p>
-               </div>
-               <a href="pages/programs/" class="featured-programs__view-all">
-                  View All Programs
+          <div class="featured-programs__list">
+            <!-- BCA -->
+            <div class="featured-programs__item">
+              <article class="program-card">
+                <div class="program-card__header">
+                  <div class="program-card__icon">
+                    <i class="fa-solid fa-computer"></i>
+                  </div>
+
+                  <div class="program-card__heading">
+                    <h3 class="program-card__title">BCA</h3>
+                    <p class="program-card__subtitle">
+                      <span class="program-card__subtitle-text">
+                        Bachelor of Computer Applications
+                      </span>
+                    </p>
+                  </div>
+                </div>
+
+                <p class="program-card__description">
+                  Build skills in software, coding, and modern IT systems.
+                </p>
+
+                <a href="pages/programs/bca/" class="program-card__link">
+                  Explore
                   <i class="fa-solid fa-arrow-right"></i>
-               </a>
+                </a>
+              </article>
             </div>
+            <!-- BBA -->
+            <div class="featured-programs__item">
+              <article class="program-card">
+                <div class="program-card__header">
+                  <div class="program-card__icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                  </div>
 
-            <div class="featured-programs__list">
-               <!-- BCA -->
-               <div class="featured-programs__item">
-                  <article class="program-card">
-                     <div class="program-card__header">
-                        <div class="program-card__icon">
-                           <i class="fa-solid fa-computer"></i>
-                        </div>
+                  <div class="program-card__heading">
+                    <h3 class="program-card__title">BBA</h3>
+                    <p class="program-card__subtitle">
+                      <span class="program-card__subtitle-text">
+                        Bachelor of Business Administration
+                      </span>
+                    </p>
+                  </div>
+                </div>
 
-                        <div class="program-card__heading">
-                           <h3 class="program-card__title">
-                              BCA
-                           </h3>
-                           <p class="program-card__subtitle">
-                              <span class="program-card__subtitle-text">
-                                 Bachelor of Computer Applications
-                              </span>
-                           </p>
-                        </div>
-                     </div>
+                <div class="program-card__content">
+                  <p class="program-card__description">
+                    Learn business, management and leadership skills.
+                  </p>
+                </div>
 
-                        <p class="program-card__description">
-                           Build skills in software, coding, and modern IT systems.
-                        </p>
-
-                     <a href="pages/programs/bca/" class="program-card__link">
-                        Explore
-                        <i class="fa-solid fa-arrow-right"></i>
-                     </a>
-                  </article>
-               </div>
-               <!-- BBA -->
-               <div class="featured-programs__item">
-                  <article class="program-card">
-                     <div class="program-card__header">
-                        <div class="program-card__icon">
-                           <i class="fa-solid fa-briefcase"></i>
-                        </div>
-
-                        <div class="program-card__heading">
-                           <h3 class="program-card__title">
-                              BBA
-                           </h3>
-                           <p class="program-card__subtitle">
-                              <span class="program-card__subtitle-text">
-                                 Bachelor of Business Administration
-                              </span>
-                           </p>
-                        </div>
-                     </div>
-
-                     <div class="program-card__content">
-                        <p class="program-card__description">
-                           Learn business, management and leadership skills.
-                        </p>
-                     </div>
-
-                     <a href="pages/programs/bba/" class="program-card__link">
-                        Explore
-                        <i class="fa-solid fa-arrow-right"></i>
-                     </a>
-                  </article>
-               </div>
-               <!-- BSc -->
-               <div class="featured-programs__item">
-                  <article class="program-card">
-                     <div class="program-card__header">
-                        <div class="program-card__icon">
-                           <i class="fa-solid fa-flask"></i>
-                        </div>
-
-                        <div class="program-card__heading">
-                           <h3 class="program-card__title">
-                              BSc
-                           </h3>
-                           <p class="program-card__subtitle">
-                              <span class="program-card__subtitle-text">
-                                 Bachelor of Science
-                              </span>
-                           </p>
-                        </div>
-                     </div>
-
-                     <div class="program-card__content">
-                        <p class="program-card__description">
-                           Explore physics, chemistry, biology and data science.
-                        </p>
-                     </div>
-
-                     <a href="pages/programs/bsc/" class="program-card__link">
-                        Explore
-                        <i class="fa-solid fa-arrow-right"></i>
-                     </a>
-                  </article>
-               </div>
-               <!-- BA -->
-               <div class="featured-programs__item">
-                  <article class="program-card">
-                     <div class="program-card__header">
-                        <div class="program-card__icon">
-                           <i class="fa-solid fa-palette"></i>
-                        </div>
-
-                        <div class="program-card__heading">
-                           <h3 class="program-card__title">
-                              BA
-                           </h3>
-                           <p class="program-card__subtitle">
-                              <span class="program-card__subtitle-text">
-                                 Bachelor of Arts
-                              </span>
-                           </p>
-                        </div>
-                     </div>
-
-                     <div class="program-card__content">
-                        <p class="program-card__description">
-                           Study humanities, social sciences, and creative disciplines.
-                        </p>
-                     </div>
-
-                     <a href="pages/programs/ba/" class="program-card__link">
-                        Explore
-                        <i class="fa-solid fa-arrow-right"></i>
-                     </a>
-                  </article>
-               </div>
-               <!-- MBA -->
-               <div class="featured-programs__item">
-                  <article class="program-card">
-                     <div class="program-card__header">
-                        <div class="program-card__icon">
-                           <i class="fa-solid fa-chart-column"></i>
-                        </div>
-
-                        <div class="program-card__heading">
-                           <h3 class="program-card__title">
-                              MBA
-                           </h3>
-                           <p class="program-card__subtitle">
-                              <span class="program-card__subtitle-text">
-                                 Master of Business Administration
-                              </span>
-                           </p>
-                        </div>
-                     </div>
-
-                     <div class="program-card__content">
-                        <p class="program-card__description">
-                           Advance your career with strategic and managerial expertise.
-                        </p>
-                     </div>
-
-                     <a href="pages/programs/mba/" class="program-card__link">
-                        Explore
-                        <i class="fa-solid fa-arrow-right"></i>
-                     </a>
-                  </article>
-               </div>
-               <!-- LLB -->
-               <div class="featured-programs__item">
-                  <article class="program-card">
-                     <div class="program-card__header">
-                        <div class="program-card__icon">
-                           <i class="fa-solid fa-scale-balanced"></i>
-                        </div>
-
-                        <div class="program-card__heading">
-                           <h3 class="program-card__title">
-                              LLB
-                           </h3>
-                           <p class="program-card__subtitle">
-                              <span class="program-card__subtitle-text">
-                                 Bachelor of Laws
-                              </span>
-                           </p>
-                        </div>
-                     </div>
-
-                     <div class="program-card__content">
-                        <p class="program-card__description">
-                           Build a career in law, justice, and legal studies.
-                        </p>
-                     </div>
-
-                     <a href="pages/programs/llb/" class="program-card__link">
-                        Explore
-                        <i class="fa-solid fa-arrow-right"></i>
-                     </a>
-                  </article>
-               </div>
+                <a href="pages/programs/bba/" class="program-card__link">
+                  Explore
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </article>
             </div>
+            <!-- BSc -->
+            <div class="featured-programs__item">
+              <article class="program-card">
+                <div class="program-card__header">
+                  <div class="program-card__icon">
+                    <i class="fa-solid fa-flask"></i>
+                  </div>
 
-         </div>
+                  <div class="program-card__heading">
+                    <h3 class="program-card__title">BSc</h3>
+                    <p class="program-card__subtitle">
+                      <span class="program-card__subtitle-text">
+                        Bachelor of Science
+                      </span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="program-card__content">
+                  <p class="program-card__description">
+                    Explore physics, chemistry, biology and data science.
+                  </p>
+                </div>
+
+                <a href="pages/programs/bsc/" class="program-card__link">
+                  Explore
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </article>
+            </div>
+            <!-- BA -->
+            <div class="featured-programs__item">
+              <article class="program-card">
+                <div class="program-card__header">
+                  <div class="program-card__icon">
+                    <i class="fa-solid fa-palette"></i>
+                  </div>
+
+                  <div class="program-card__heading">
+                    <h3 class="program-card__title">BA</h3>
+                    <p class="program-card__subtitle">
+                      <span class="program-card__subtitle-text">
+                        Bachelor of Arts
+                      </span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="program-card__content">
+                  <p class="program-card__description">
+                    Study humanities, social sciences, and creative disciplines.
+                  </p>
+                </div>
+
+                <a href="pages/programs/ba/" class="program-card__link">
+                  Explore
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </article>
+            </div>
+            <!-- MBA -->
+            <div class="featured-programs__item">
+              <article class="program-card">
+                <div class="program-card__header">
+                  <div class="program-card__icon">
+                    <i class="fa-solid fa-chart-column"></i>
+                  </div>
+
+                  <div class="program-card__heading">
+                    <h3 class="program-card__title">MBA</h3>
+                    <p class="program-card__subtitle">
+                      <span class="program-card__subtitle-text">
+                        Master of Business Administration
+                      </span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="program-card__content">
+                  <p class="program-card__description">
+                    Advance your career with strategic and managerial expertise.
+                  </p>
+                </div>
+
+                <a href="pages/programs/mba/" class="program-card__link">
+                  Explore
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </article>
+            </div>
+            <!-- LLB -->
+            <div class="featured-programs__item">
+              <article class="program-card">
+                <div class="program-card__header">
+                  <div class="program-card__icon">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                  </div>
+
+                  <div class="program-card__heading">
+                    <h3 class="program-card__title">LLB</h3>
+                    <p class="program-card__subtitle">
+                      <span class="program-card__subtitle-text">
+                        Bachelor of Laws
+                      </span>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="program-card__content">
+                  <p class="program-card__description">
+                    Build a career in law, justice, and legal studies.
+                  </p>
+                </div>
+
+                <a href="pages/programs/llb/" class="program-card__link">
+                  Explore
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
       </section>
 
       <!-- Admission Process -->
       <section class="admission-process">
-         <div class="container">
+        <div class="container">
+          <div class="admission-process__header">
+            <div class="admission-process__content">
+              <h2 class="admission-process__title">Admission Process</h2>
+              <p class="admission-process__description">
+                Follow these simple steps to begin your journey at AIMFIELD
+                University.
+              </p>
+            </div>
 
-            <div class="admission-process__header">
-               <div class="admission-process__content">
-                  <h2 class="admission-process__title">
-                     Admission Process
-                  </h2>
-                  <p class="admission-process__description">
-                     Follow these simple steps to begin your journey at AIMFIELD University.
-                  </p>
-               </div>
+            <a href="pages/admissions/" class="admission-process__link">
+              <span>Learn More About Admissions</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
 
-               <a href="pages/admissions/" class="admission-process__link">
-                  <span>Learn More About Admissions</span>
+          <ol class="admission-process__steps">
+            <li class="admission-process__step">
+              <span class="admission-process__step-number">1</span>
+
+              <div class="admission-process__step-icon">
+                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              </div>
+
+              <div class="admission-process__step-content">
+                <h3 class="admission-process__step-title">Choose Program</h3>
+
+                <p class="admission-process__step-description">
+                  Explore our academic programs and select the one that aligns
+                  with your goals.
+                </p>
+
+                <a
+                  href="pages/admissions/"
+                  class="admission-process__step-link"
+                  aria-label="Learn more about choosing a program"
+                >
+                  <span>Learn More</span>
                   <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-               </a>
-            </div>
+                </a>
+              </div>
+            </li>
 
-            <ol class="admission-process__steps">
-               <li class="admission-process__step">
-                  <span class="admission-process__step-number">1</span>
+            <li class="admission-process__step">
+              <span class="admission-process__step-number">2</span>
 
-                  <div class="admission-process__step-icon">
-                     <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-                  </div>
+              <div class="admission-process__step-icon">
+                <i class="fa-solid fa-file-pen" aria-hidden="true"></i>
+              </div>
 
-                  <div class="admission-process__step-content">
-                     <h3 class="admission-process__step-title">
-                        Choose Program
-                     </h3>
+              <div class="admission-process__step-content">
+                <h3 class="admission-process__step-title">Fill Application</h3>
 
-                     <p class="admission-process__step-description">
-                        Explore our academic programs and select the one that aligns with your goals.
-                     </p>
+                <p class="admission-process__step-description">
+                  Complete the online application form with accurate academic
+                  and personal information.
+                </p>
 
-                     <a href="pages/admissions/" 
-                        class="admission-process__step-link"
-                        aria-label="Learn more about choosing a program"
-                     >
-                        <span>Learn More</span>
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </li>
+                <a
+                  href="pages/admissions/"
+                  class="admission-process__step-link"
+                  aria-label="Learn more about filling out the application"
+                >
+                  <span>Learn More</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </li>
 
-               <li class="admission-process__step">
-                  <span class="admission-process__step-number">2</span>
+            <li class="admission-process__step">
+              <span class="admission-process__step-number">3</span>
 
-                  <div class="admission-process__step-icon">
-                     <i class="fa-solid fa-file-pen" aria-hidden="true"></i>
-                  </div>
+              <div class="admission-process__step-icon">
+                <i class="fa-solid fa-file-arrow-up" aria-hidden="true"></i>
+              </div>
 
-                  <div class="admission-process__step-content">
-                     <h3 class="admission-process__step-title">
-                        Fill Application
-                     </h3>
+              <div class="admission-process__step-content">
+                <h3 class="admission-process__step-title">Upload Documents</h3>
 
-                     <p class="admission-process__step-description">
-                        Complete the online application form with accurate academic and personal information.
-                     </p>
+                <p class="admission-process__step-description">
+                  Submit the required academic records and supporting documents
+                  for review.
+                </p>
 
-                     <a href="pages/admissions/" 
-                        class="admission-process__step-link"
-                        aria-label="Learn more about filling out the application"
-                     >
-                        <span>Learn More</span>
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </li>
+                <a
+                  href="pages/admissions/"
+                  class="admission-process__step-link"
+                  aria-label="Learn more about uploading documents"
+                >
+                  <span>Learn More</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </li>
 
-               <li class="admission-process__step">
-                  <span class="admission-process__step-number">3</span>
+            <li class="admission-process__step">
+              <span class="admission-process__step-number">4</span>
 
-                  <div class="admission-process__step-icon">
-                     <i class="fa-solid fa-file-arrow-up" aria-hidden="true"></i>
-                  </div>
+              <div class="admission-process__step-icon">
+                <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              </div>
 
-                  <div class="admission-process__step-content">
-                     <h3 class="admission-process__step-title">
-                        Upload Documents
-                     </h3>
+              <div class="admission-process__step-content">
+                <h3 class="admission-process__step-title">Confirm Admission</h3>
 
-                     <p class="admission-process__step-description">
-                        Submit the required academic records and supporting documents for review.
-                     </p>
+                <p class="admission-process__step-description">
+                  Accept your offer and complete enrollment to secure your
+                  place.
+                </p>
 
-                     <a href="pages/admissions/" 
-                        class="admission-process__step-link"
-                        aria-label="Learn more about uploading documents"
-                     >
-                        <span>Learn More</span>
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </li>
+                <a
+                  href="pages/admissions/"
+                  class="admission-process__step-link"
+                  aria-label="Learn more about confirming admission"
+                >
+                  <span>Learn More</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </li>
+          </ol>
 
-               <li class="admission-process__step">
-                  <span class="admission-process__step-number">4</span>
-
-                  <div class="admission-process__step-icon">
-                     <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                  </div>
-
-                  <div class="admission-process__step-content">
-                     <h3 class="admission-process__step-title">
-                        Confirm Admission
-                     </h3>
-
-                     <p class="admission-process__step-description">
-                        Accept your offer and complete enrollment to secure your place.
-                     </p>
-
-                     <a href="pages/admissions/" 
-                        class="admission-process__step-link"
-                        aria-label="Learn more about confirming admission"
-                     >
-                        <span>Learn More</span>
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </li>
-            </ol>
-
-            <div class="admission-process__cta">
-               <a href="pages/important-dates/"
-                  class="admission-process__cta-button">
-                  <i class="fa-regular fa-calendar" aria-hidden="true"></i>
-                  <span>Check Important Dates</span>
-               </a>
-            </div>
-            
-         </div>
+          <div class="admission-process__cta">
+            <a
+              href="pages/important-dates/"
+              class="admission-process__cta-button"
+            >
+              <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+              <span>Check Important Dates</span>
+            </a>
+          </div>
+        </div>
       </section>
 
       <!-- Campus Life -->
       <section class="campus-life" aria-labelledby="campus-life-title">
-         <div class="container">
+        <div class="container">
+          <div class="campus-life__header">
+            <div class="campus-life__content">
+              <h2 class="campus-life__title" id="campus-life-title">
+                Campus Life
+              </h2>
+              <p class="campus-life__description">
+                Experience a vibrant and inspiring life beyond academics.
+              </p>
+            </div>
 
-            <div class="campus-life__header">
-               <div class="campus-life__content">
-                  <h2 class="campus-life__title" id="campus-life-title">
-                     Campus Life
-                  </h2>
-                  <p class="campus-life__description">
-                     Experience a vibrant and inspiring life beyond academics.
-                  </p>
-               </div>
+            <a href="pages/campus-life/" class="campus-life__cta">
+              Explore Campus Life
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
 
-               <a href="pages/campus-life/" class="campus-life__cta">
-                  Explore Campus Life
+          <div class="campus-life__slider">
+            <!-- Card 1: Clubs & Activities -->
+            <article class="campus-life__card">
+              <div class="campus-life__image-wrapper">
+                <img
+                  src="/img/campus-life/campus-life-1.webp"
+                  class="campus-life__image"
+                  alt="Students participating in campus activities"
+                />
+              </div>
+
+              <div class="campus-life__card-content">
+                <div class="campus-life__card-header">
+                  <div class="campus-life__icon">
+                    <i class="fa-solid fa-users" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="campus-life__card-title">Clubs & Activities</h3>
+                </div>
+
+                <p class="campus-life__card-description">
+                  Join student clubs, events, and leadership programs that
+                  enrich campus life.
+                </p>
+
+                <a
+                  href="pages/campus-life/clubs/"
+                  class="campus-life__link"
+                  aria-label="Learn more about Clubs and Activities"
+                >
+                  Learn More
                   <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-               </a>
-            </div>
+                </a>
+              </div>
+            </article>
 
-            <div class="campus-life__slider">
-               <!-- Card 1: Clubs & Activities -->
-               <article class="campus-life__card">
-                  <div class="campus-life__image-wrapper">
-                     <img src="/img/campus-life/campus-life-1.jpg"
-                        class="campus-life__image"
-                        alt="Students participating in campus activities">
+            <!-- Card 2: Sports & Fitness -->
+            <article class="campus-life__card">
+              <div class="campus-life__image-wrapper">
+                <img
+                  src="/img/campus-life/campus-life-2.webp"
+                  alt="Students participating in sports and fitness activities"
+                  class="campus-life__image"
+                />
+              </div>
+
+              <div class="campus-life__card-content">
+                <div class="campus-life__card-header">
+                  <div class="campus-life__icon">
+                    <i class="fa-solid fa-dumbbell" aria-hidden="true"></i>
                   </div>
+                  <h3 class="campus-life__card-title">Sports & Fitness</h3>
+                </div>
 
-                  <div class="campus-life__card-content">
-                     <div class="campus-life__card-header">
-                        <div class="campus-life__icon">
-                           <i class="fa-solid fa-users" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="campus-life__card-title">
-                           Clubs & Activities
-                        </h3>
-                     </div>
+                <p class="campus-life__card-description">
+                  Stay active with sports programs, fitness facilities, and
+                  recreational activities.
+                </p>
 
-                     <p class="campus-life__card-description">
-                        Join student clubs, events, and leadership programs that enrich campus life.
-                     </p>
+                <a
+                  href="pages/campus-life/sports/"
+                  class="campus-life__link"
+                  aria-label="Learn more about Sports and Fitness"
+                >
+                  Learn More
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
 
-                     <a href="pages/campus-life/clubs/"
-                        class="campus-life__link"
-                        aria-label="Learn more about Clubs and Activities">
-                        Learn More
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
+            <!-- Card 3: Hostel Facilities -->
+            <article class="campus-life__card">
+              <div class="campus-life__image-wrapper">
+                <img
+                  src="/img/campus-life/campus-life-3.webp"
+                  alt="Students studying together in a university hostel"
+                  class="campus-life__image"
+                />
+              </div>
+
+              <div class="campus-life__card-content">
+                <div class="campus-life__card-header">
+                  <div class="campus-life__icon">
+                    <i class="fa-solid fa-bed" aria-hidden="true"></i>
                   </div>
-               </article>
+                  <h3 class="campus-life__card-title">Hostel Facilities</h3>
+                </div>
 
-               <!-- Card 2: Sports & Fitness -->
-               <article class="campus-life__card">
-                  <div class="campus-life__image-wrapper">
-                     <img src="/img/campus-life/campus-life-2.jpg"
-                        alt="Students participating in sports and fitness activities"
-                        class="campus-life__image">
+                <p class="campus-life__card-description">
+                  Enjoy comfortable hostel living with modern facilities and
+                  study spaces.
+                </p>
+
+                <a
+                  href="pages/campus-life/hostels/"
+                  class="campus-life__link"
+                  aria-label="Learn more about Hostel Facilities"
+                >
+                  Learn More
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 4: Campus Events -->
+            <article class="campus-life__card">
+              <div class="campus-life__image-wrapper">
+                <img
+                  src="/img/campus-life/campus-life-4.webp"
+                  alt="Students attending campus cultural events"
+                  class="campus-life__image"
+                />
+              </div>
+
+              <div class="campus-life__card-content">
+                <div class="campus-life__card-header">
+                  <div class="campus-life__icon">
+                    <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
                   </div>
+                  <h3 class="campus-life__card-title">Campus Events</h3>
+                </div>
 
-                  <div class="campus-life__card-content">
-                     <div class="campus-life__card-header">
-                        <div class="campus-life__icon">
-                           <i class="fa-solid fa-dumbbell" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="campus-life__card-title">
-                           Sports & Fitness
-                        </h3>
-                     </div>
+                <p class="campus-life__card-description">
+                  Attend cultural festivals, workshops, guest lectures, and
+                  student events.
+                </p>
 
-                     <p class="campus-life__card-description">
-                        Stay active with sports programs, fitness facilities, and recreational activities.
-                     </p>
-
-                     <a href="pages/campus-life/sports/"
-                        class="campus-life__link"
-                        aria-label="Learn more about Sports and Fitness">
-                        Learn More
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </article>
-
-               <!-- Card 3: Hostel Facilities -->
-               <article class="campus-life__card">
-                  <div class="campus-life__image-wrapper">
-                     <img src="/img/campus-life/campus-life-3.jpg"
-                        alt="Students studying together in a university hostel"
-                        class="campus-life__image">
-                  </div>
-
-                  <div class="campus-life__card-content">
-                     <div class="campus-life__card-header">
-                        <div class="campus-life__icon">
-                           <i class="fa-solid fa-bed" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="campus-life__card-title">
-                           Hostel Facilities
-                        </h3>
-                     </div>
-
-                     <p class="campus-life__card-description">
-                        Enjoy comfortable hostel living with modern facilities and study spaces.
-                     </p>
-
-                     <a href="pages/campus-life/hostels/"
-                        class="campus-life__link"
-                        aria-label="Learn more about Hostel Facilities">
-                        Learn More
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </article>
-
-               <!-- Card 4: Campus Events -->
-               <article class="campus-life__card">
-                  <div class="campus-life__image-wrapper">
-                     <img src="/img/campus-life/campus-life-4.jpg"
-                        alt="Students attending campus cultural events"
-                        class="campus-life__image">
-                  </div>
-
-                  <div class="campus-life__card-content">
-                     <div class="campus-life__card-header">
-                        <div class="campus-life__icon">
-                           <i class="fa-solid fa-calendar-days" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="campus-life__card-title">
-                           Campus Events
-                        </h3>
-                     </div>
-
-                     <p class="campus-life__card-description">
-                        Attend cultural festivals, workshops, guest lectures, and student events.
-                     </p>
-
-                     <a href="pages/campus-life/events/"
-                        class="campus-life__link"
-                        aria-label="Learn more about Campus Events">
-                        Learn More
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
-               </article>
-            </div>
-            
-         </div>
+                <a
+                  href="pages/campus-life/events/"
+                  class="campus-life__link"
+                  aria-label="Learn more about Campus Events"
+                >
+                  Learn More
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
 
       <!-- Placement & Career Support -->
-      <section class="placement-support" aria-labelledby="placement-support-title">
-         <div class="container">
+      <section
+        class="placement-support"
+        aria-labelledby="placement-support-title"
+      >
+        <div class="container">
+          <!-- Overview -->
+          <div class="placement-support__overview">
+            <div class="placement-support__content">
+              <div class="placement-support__topbar">
+                <div class="placement-support__label-group">
+                  <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                  <span class="placement-support__label">
+                    Placement & Career Support
+                  </span>
+                </div>
 
-            <!-- Overview -->
-            <div class="placement-support__overview">
-               <div class="placement-support__content">
-                  <div class="placement-support__topbar">
-                     <div class="placement-support__label-group">
-                        <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                        <span class="placement-support__label">
-                           Placement & Career Support
-                        </span>
-                     </div>
+                <a href="pages/placements/" class="placement-support__link">
+                  <span>Explore Career Opportunities</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
 
-                     <a href="pages/placements/" class="placement-support__link">
-                        <span>Explore Career Opportunities</span>
-                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                     </a>
-                  </div>
+              <h2 class="placement-support__title" id="placement-support-title">
+                Your Career, Our Priority
+              </h2>
 
-                  <h2 class="placement-support__title" id="placement-support-title">
-                     Your Career, Our Priority
-                  </h2>
-
-                  <p class="placement-support__description">
-                     Dedicated guidance, industry connections, and career-focused support to help students achieve their professional goals and confidently enter the workforce.
-                  </p>
-                  <!-- Stats -->
-                  <div class="placement-support__stats">
-                     <!-- Stat 1 -->
-                     <article class="placement-support__stat-card">
-                        <div class="placement-support__stat-icon">
-                           <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
-                        </div>
-                        <span class="placement-support__stat-value">
-                           95%
-                        </span>
-                        <span class="placement-support__stat-label">
-                           Placement Rate
-                        </span>
-                     </article>
-                     <!-- Stat 2 -->
-                     <article class="placement-support__stat-card">
-                        <div class="placement-support__stat-icon">
-                           <i class="fa-solid fa-building" aria-hidden="true"></i>
-                        </div>
-                        <span class="placement-support__stat-value">
-                           150+
-                        </span>
-                        <span class="placement-support__stat-label">
-                           Recruiting Partners
-                        </span>
-                     </article>
-                     <!-- Stat 3 -->
-                     <article class="placement-support__stat-card">
-                        <div class="placement-support__stat-icon">
-                           <i class="fa-solid fa-user-graduate" aria-hidden="true"></i>
-                        </div>
-                        <span class="placement-support__stat-value">
-                           1000+
-                        </span>
-                        <span class="placement-support__stat-label">
-                           Successful Alumni
-                        </span>
-                     </article>
-                     <!-- Stat 4 -->
-                     <article class="placement-support__stat-card">
-                        <div class="placement-support__stat-icon">
-                           <i class="fa-solid fa-headset" aria-hidden="true"></i>
-                        </div>
-                        <span class="placement-support__stat-value">
-                           24/7
-                        </span>
-                        <span class="placement-support__stat-label">
-                           Career Support
-                        </span>
-                     </article>
+              <p class="placement-support__description">
+                Dedicated guidance, industry connections, and career-focused
+                support to help students achieve their professional goals and
+                confidently enter the workforce.
+              </p>
+              <!-- Stats -->
+              <div class="placement-support__stats">
+                <!-- Stat 1 -->
+                <article class="placement-support__stat-card">
+                  <div class="placement-support__stat-icon">
+                    <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
                   </div>
-               </div>
-
-               <div class="placement-support__media">
-                  <img src="/img/placement-support/placement-support.webp"
-                     class="placement-support__image"
-                     alt="Students receiving career guidance and placement support">
-               </div>
-            </div>
-            <!-- Career Features Slider -->
-            <div class="placement-support__slider swiper">
-               <div class="swiper-wrapper">
-                  <!-- Slide 1 -->
-                  <div class="swiper-slide">
-                     <a href="pages/placements/" class="placement-support__feature-card">
-                        <div class="placement-support__feature-icon">
-                           <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="placement-support__feature-title">
-                           Internship Support
-                        </h3>
-                        <ul class="placement-support__feature-list">
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Industry internship opportunities</span>
-                           </li>
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Partner company programs</span>
-                           </li>
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Hands-on work experience</span>
-                           </li>
-                        </ul>
-                     </a>
+                  <span class="placement-support__stat-value"> 95% </span>
+                  <span class="placement-support__stat-label">
+                    Placement Rate
+                  </span>
+                </article>
+                <!-- Stat 2 -->
+                <article class="placement-support__stat-card">
+                  <div class="placement-support__stat-icon">
+                    <i class="fa-solid fa-building" aria-hidden="true"></i>
                   </div>
-                  <!-- Slide 2 -->
-                  <div class="swiper-slide">
-                     <a href="pages/placements/" class="placement-support__feature-card">
-                        <div class="placement-support__feature-icon">
-                           <i class="fa-solid fa-compass" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="placement-support__feature-title">
-                           Career Guidance
-                        </h3>
-                        <ul class="placement-support__feature-list">
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>One-on-one mentoring sessions</span>
-                           </li>
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Career planning assistance</span>
-                           </li>
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Professional development support</span>
-                           </li>
-                        </ul>
-                     </a>
+                  <span class="placement-support__stat-value"> 150+ </span>
+                  <span class="placement-support__stat-label">
+                    Recruiting Partners
+                  </span>
+                </article>
+                <!-- Stat 3 -->
+                <article class="placement-support__stat-card">
+                  <div class="placement-support__stat-icon">
+                    <i class="fa-solid fa-user-graduate" aria-hidden="true"></i>
                   </div>
-                  <!-- Slide 3 -->
-                  <div class="swiper-slide">
-                     <a href="pages/placements/" class="placement-support__feature-card">
-                        <div class="placement-support__feature-icon">
-                           <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="placement-support__feature-title">
-                           Industry Workshops
-                        </h3>
-                        <ul class="placement-support__feature-list">
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Expert-led training sessions</span>
-                           </li>
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Industry-relevant skill building</span>
-                           </li>
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Networking opportunities</span>
-                           </li>
-                        </ul>
-                     </a>
+                  <span class="placement-support__stat-value"> 1000+ </span>
+                  <span class="placement-support__stat-label">
+                    Successful Alumni
+                  </span>
+                </article>
+                <!-- Stat 4 -->
+                <article class="placement-support__stat-card">
+                  <div class="placement-support__stat-icon">
+                    <i class="fa-solid fa-headset" aria-hidden="true"></i>
                   </div>
-                  <!-- Slide 4 -->
-                  <div class="swiper-slide">
-                     <a href="pages/placements/" class="placement-support__feature-card">
-                        <div class="placement-support__feature-icon">
-                           <i class="fa-solid fa-handshake" aria-hidden="true"></i>
-                        </div>
-                        <h3 class="placement-support__feature-title">
-                           Campus Placements
-                        </h3>
-                        <ul class="placement-support__feature-list">
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Top recruiter partnerships</span>
-                           </li>
-
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Placement preparation programs</span>
-                           </li>
-
-                           <li>
-                              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-                              <span>Dedicated hiring support</span>
-                           </li>
-                        </ul>
-                     </a>
-                  </div>
-               </div>
-
-               <div class="placement-support__swiper-pagination swiper-pagination"></div>
-            </div>
-            <!-- CTA -->
-            <div class="placement-support__cta">
-               <div class="placement-support__cta-content">
-                  <div class="placement-support__cta-icon">
-                     <i class="fa-solid fa-trophy" aria-hidden="true"></i>
-                  </div>
-                  <div class="placement-support__cta-body">
-                     <h3 class="placement-support__cta-title">
-                        Building Futures Since Day One
-                     </h3>
-                     <p class="placement-support__cta-text">
-                        Our strong industry network and continuous training programs ensure students are job-ready future-ready.
-                     </p>
-                  </div>
-               </div>
-               <div class="placement-support__cta-actions">
-                  <a href="pages/placements/"
-                     class="placement-support__cta-button placement-support__cta-button--primary">
-                     <i class="fa-solid fa-building" aria-hidden="true"></i>
-                     <span>View Placement Partners</span>
-                  </a>
-                  <a href="pages/contact/"
-                     class="placement-support__cta-button placement-support__cta-button--secondary">
-                     <i class="fa-solid fa-comments" aria-hidden="true"></i>
-                     <span>Talk to an Advisor</span>
-                  </a>
-               </div>
+                  <span class="placement-support__stat-value"> 24/7 </span>
+                  <span class="placement-support__stat-label">
+                    Career Support
+                  </span>
+                </article>
+              </div>
             </div>
 
-         </div>
+            <div class="placement-support__media">
+              <img
+                src="/img/placement-support/placement-support.webp"
+                class="placement-support__image"
+                alt="Students receiving career guidance and placement support"
+              />
+            </div>
+          </div>
+          <!-- Career Features Slider -->
+          <div class="placement-support__slider swiper">
+            <div class="swiper-wrapper">
+              <!-- Slide 1 -->
+              <div class="swiper-slide">
+                <a
+                  href="pages/placements/"
+                  class="placement-support__feature-card"
+                >
+                  <div class="placement-support__feature-icon">
+                    <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="placement-support__feature-title">
+                    Internship Support
+                  </h3>
+                  <ul class="placement-support__feature-list">
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Industry internship opportunities</span>
+                    </li>
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Partner company programs</span>
+                    </li>
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Hands-on work experience</span>
+                    </li>
+                  </ul>
+                </a>
+              </div>
+              <!-- Slide 2 -->
+              <div class="swiper-slide">
+                <a
+                  href="pages/placements/"
+                  class="placement-support__feature-card"
+                >
+                  <div class="placement-support__feature-icon">
+                    <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="placement-support__feature-title">
+                    Career Guidance
+                  </h3>
+                  <ul class="placement-support__feature-list">
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>One-on-one mentoring sessions</span>
+                    </li>
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Career planning assistance</span>
+                    </li>
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Professional development support</span>
+                    </li>
+                  </ul>
+                </a>
+              </div>
+              <!-- Slide 3 -->
+              <div class="swiper-slide">
+                <a
+                  href="pages/placements/"
+                  class="placement-support__feature-card"
+                >
+                  <div class="placement-support__feature-icon">
+                    <i
+                      class="fa-solid fa-chalkboard-user"
+                      aria-hidden="true"
+                    ></i>
+                  </div>
+                  <h3 class="placement-support__feature-title">
+                    Industry Workshops
+                  </h3>
+                  <ul class="placement-support__feature-list">
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Expert-led training sessions</span>
+                    </li>
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Industry-relevant skill building</span>
+                    </li>
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Networking opportunities</span>
+                    </li>
+                  </ul>
+                </a>
+              </div>
+              <!-- Slide 4 -->
+              <div class="swiper-slide">
+                <a
+                  href="pages/placements/"
+                  class="placement-support__feature-card"
+                >
+                  <div class="placement-support__feature-icon">
+                    <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="placement-support__feature-title">
+                    Campus Placements
+                  </h3>
+                  <ul class="placement-support__feature-list">
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Top recruiter partnerships</span>
+                    </li>
+
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Placement preparation programs</span>
+                    </li>
+
+                    <li>
+                      <i
+                        class="fa-solid fa-circle-check"
+                        aria-hidden="true"
+                      ></i>
+                      <span>Dedicated hiring support</span>
+                    </li>
+                  </ul>
+                </a>
+              </div>
+            </div>
+
+            <div
+              class="placement-support__swiper-pagination swiper-pagination"
+            ></div>
+          </div>
+          <!-- CTA -->
+          <div class="placement-support__cta">
+            <div class="placement-support__cta-content">
+              <div class="placement-support__cta-icon">
+                <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+              </div>
+              <div class="placement-support__cta-body">
+                <h3 class="placement-support__cta-title">
+                  Building Futures Since Day One
+                </h3>
+                <p class="placement-support__cta-text">
+                  Our strong industry network and continuous training programs
+                  ensure students are job-ready future-ready.
+                </p>
+              </div>
+            </div>
+            <div class="placement-support__cta-actions">
+              <a
+                href="pages/placements/"
+                class="placement-support__cta-button placement-support__cta-button--primary"
+              >
+                <i class="fa-solid fa-building" aria-hidden="true"></i>
+                <span>View Placement Partners</span>
+              </a>
+              <a
+                href="pages/contact/"
+                class="placement-support__cta-button placement-support__cta-button--secondary"
+              >
+                <i class="fa-solid fa-comments" aria-hidden="true"></i>
+                <span>Talk to an Advisor</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </section>
+    </main>
 
-   </main>
+    <footer id="site-footer"></footer>
 
-   <footer id="site-footer"></footer>
-
-   <!-- Authentication Modal -->
-   <div class="auth-modal js-auth-modal">
+    <!-- Authentication Modal -->
+    <div class="auth-modal js-auth-modal">
       <div class="auth-modal__overlay js-auth-overlay"></div>
 
-      <div class="auth-modal__dialog"
-           role="dialog"
-           aria-modal="true"
-           aria-labelledby="auth-modal-title"
-           aria-describedby="auth-modal-description">
+      <div
+        class="auth-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="auth-modal-title"
+        aria-describedby="auth-modal-description"
+      >
+        <header class="auth-modal__header">
+          <button
+            class="auth-modal__close js-auth-close"
+            type="button"
+            aria-label="Close authentication modal"
+          >
+            <i class="fa-solid fa-xmark" aria-hidden="true"> </i>
+          </button>
 
-         <header class="auth-modal__header">
-            <button class="auth-modal__close js-auth-close"
-                    type="button"
-                    aria-label="Close authentication modal">
-               <i class="fa-solid fa-xmark" aria-hidden="true">
-               </i>
+          <h2 class="auth-modal__title js-auth-title" id="auth-modal-title">
+            Welcome Back
+          </h2>
+
+          <p
+            class="auth-modal__description js-auth-description"
+            id="auth-modal-description"
+          >
+            Sign in to continue your learning journey.
+          </p>
+        </header>
+
+        <form class="auth-modal__form js-auth-form" novalidate>
+          <!-- Email Field -->
+          <div class="auth-modal__field">
+            <label class="auth-modal__label visually-hidden" for="email">
+              Email Address
+            </label>
+
+            <div class="auth-modal__input-wrapper">
+              <i
+                class="fa-regular fa-envelope auth-modal__input-icon"
+                aria-hidden="true"
+              >
+              </i>
+              <input
+                class="auth-modal__input js-email-input"
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="Enter your email address"
+                required
+              />
+            </div>
+
+            <p
+              class="auth-modal__error js-email-error"
+              aria-live="polite"
+              aria-atomic="true"
+            ></p>
+          </div>
+
+          <!-- Password Field -->
+          <div class="auth-modal__field">
+            <label class="auth-modal__label visually-hidden" for="password">
+              Password
+            </label>
+
+            <div class="auth-modal__input-wrapper">
+              <i
+                class="fa-solid fa-lock auth-modal__input-icon"
+                aria-hidden="true"
+              >
+              </i>
+
+              <input
+                class="auth-modal__input js-password-input"
+                type="password"
+                id="password"
+                name="password"
+                autocomplete="current-password"
+                placeholder="Enter your password"
+                required
+              />
+
+              <button
+                class="auth-modal__toggle js-password-toggle"
+                type="button"
+                aria-label="Show password"
+                aria-pressed="false"
+              >
+                <i class="fa-regular fa-eye" aria-hidden="true"> </i>
+              </button>
+            </div>
+
+            <p
+              class="auth-modal__error js-password-error"
+              aria-live="polite"
+              aria-atomic="true"
+            ></p>
+          </div>
+
+          <!-- Auth Actions -->
+          <div class="auth-modal__actions">
+            <div class="auth-modal__secondary-actions">
+              <a
+                class="auth-modal__forgot-password js-forgot-password"
+                href="#"
+              >
+                Forgot password?
+              </a>
+            </div>
+
+            <div class="auth-modal__primary-actions">
+              <button class="auth-modal__submit js-auth-submit" type="submit">
+                Sign In
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <footer class="auth-modal__footer">
+          <div class="auth-modal__divider">
+            <div class="auth-modal__divider-line"></div>
+            <span class="auth-modal__divider-text"> Or continue with </span>
+            <div class="auth-modal__divider-line"></div>
+          </div>
+
+          <div class="auth-modal__social">
+            <button
+              class="auth-modal__social-button js-social-auth"
+              data-provider="google"
+              type="button"
+            >
+              <i
+                class="fa-brands fa-google auth-modal__social-icon auth-modal__social-icon--google"
+                aria-hidden="true"
+              >
+              </i>
+              <span class="auth-modal__social-text"> Google </span>
             </button>
+            <button
+              class="auth-modal__social-button js-social-auth"
+              data-provider="facebook"
+              type="button"
+            >
+              <i
+                class="fa-brands fa-facebook-f auth-modal__social-icon auth-modal__social-icon--facebook"
+                aria-hidden="true"
+              >
+              </i>
+              <span class="auth-modal__social-text"> Facebook </span>
+            </button>
+          </div>
 
-            <h2 class="auth-modal__title js-auth-title" id="auth-modal-title">
-               Welcome Back
-            </h2>
-
-            <p class="auth-modal__description js-auth-description" id="auth-modal-description">
-               Sign in to continue your learning journey.
+          <div class="auth-modal__switch">
+            <p class="auth-modal__switch-text js-auth-switch-text">
+              Don't have an account?
             </p>
-         </header>
-
-         <form class="auth-modal__form js-auth-form" novalidate>
-            <!-- Email Field -->
-            <div class="auth-modal__field">
-               <label class="auth-modal__label visually-hidden" for="email">
-                  Email Address
-               </label>
-
-               <div class="auth-modal__input-wrapper">
-                  <i class="fa-regular fa-envelope auth-modal__input-icon" aria-hidden="true">
-                  </i>
-                  <input class="auth-modal__input js-email-input"
-                         type="email"
-                         id="email"
-                         name="email"
-                         autocomplete="email"
-                         placeholder="Enter your email address"
-                         required>
-               </div>
-
-               <p class="auth-modal__error js-email-error"
-                  aria-live="polite"
-                  aria-atomic="true">
-               </p>
-            </div>
-
-            <!-- Password Field -->
-            <div class="auth-modal__field">
-               <label class="auth-modal__label visually-hidden" for="password">
-                  Password
-               </label>
-
-               <div class="auth-modal__input-wrapper">
-                  <i class="fa-solid fa-lock auth-modal__input-icon" aria-hidden="true">
-                  </i>
-
-                  <input class="auth-modal__input js-password-input"
-                         type="password"
-                         id="password"
-                         name="password"
-                         autocomplete="current-password"
-                         placeholder="Enter your password"
-                         required>
-
-                  <button class="auth-modal__toggle js-password-toggle"
-                          type="button"
-                          aria-label="Show password"
-                          aria-pressed="false">
-                     <i class="fa-regular fa-eye" aria-hidden="true">
-                     </i>
-                  </button>
-               </div>
-
-               <p class="auth-modal__error js-password-error"
-                  aria-live="polite"
-                  aria-atomic="true"></p>
-            </div>
-
-            <!-- Auth Actions -->
-            <div class="auth-modal__actions">
-               <div class="auth-modal__secondary-actions">
-                  <a class="auth-modal__forgot-password js-forgot-password" href="#">
-                     Forgot password?
-                  </a>
-               </div>
-
-               <div class="auth-modal__primary-actions">
-                  <button class="auth-modal__submit js-auth-submit" type="submit">
-                     Sign In
-                  </button>
-               </div>
-            </div>
-         </form>
-
-         <footer class="auth-modal__footer">
-            <div class="auth-modal__divider">
-               <div class="auth-modal__divider-line">
-               </div>
-               <span class="auth-modal__divider-text">
-                  Or continue with
-               </span>
-               <div class="auth-modal__divider-line">
-               </div>
-            </div>
-
-            <div class="auth-modal__social">
-               <button class="auth-modal__social-button js-social-auth"
-                       data-provider="google"
-                       type="button">
-                  <i class="fa-brands fa-google auth-modal__social-icon auth-modal__social-icon--google"
-                     aria-hidden="true">
-                  </i>
-                  <span class="auth-modal__social-text">
-                     Google
-                  </span>
-               </button>
-               <button class="auth-modal__social-button js-social-auth"
-                       data-provider="facebook"
-                       type="button">
-                  <i class="fa-brands fa-facebook-f auth-modal__social-icon auth-modal__social-icon--facebook"
-                     aria-hidden="true">
-                  </i>
-                  <span class="auth-modal__social-text">
-                     Facebook
-                  </span>
-               </button>
-            </div>
-
-            <div class="auth-modal__switch">
-               <p class="auth-modal__switch-text js-auth-switch-text">
-                  Don't have an account?
-               </p>
-               <button class="auth-modal__mode-toggle js-mode-toggle"
-                       data-mode="signup"
-                       type="button">
-                  Create an account
-               </button>
-            </div>
-         </footer>
+            <button
+              class="auth-modal__mode-toggle js-mode-toggle"
+              data-mode="signup"
+              type="button"
+            >
+              Create an account
+            </button>
+          </div>
+        </footer>
       </div>
-   </div>
+    </div>
 
-
-   <script type="module" src="/src/js/main.js"></script>
-</body>
-
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
 </html>
