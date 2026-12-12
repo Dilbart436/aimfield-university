@@ -2,342 +2,327 @@
    Mobile Admission Process
    ========================================================================== */
 .admission-process {
-    padding: var(--section-spacing-mobile) 0 0;
+  padding: var(--section-spacing-mobile) 0 0;
 }
 
 .admission-process__header {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
 }
 
 .admission-process__content {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
 }
 
 .admission-process__title {
-    font-size: 1.5rem;
-    font-weight: 700;
-    line-height: 1.2;
-    color: var(--color-text-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
 }
 
 .admission-process__description {
-    color: var(--color-text-secondary);
-    line-height: 1.6;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
 }
 
 .admission-process__link {
-    color: var(--color-accent);
-    font-weight: 600;
-    transition: color 0.3s ease;
+  color: var(--color-accent);
+  font-weight: 600;
+  transition: color 0.3s ease;
 }
 
 .admission-process__link i {
-    font-size: 0.875rem;
-    transition:
-        transform 0.3s ease,
-        color 0.3s ease;
+  font-size: 0.875rem;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
 }
 
 .admission-process__link:hover {
-    color: var(--color-accent-hover);
+  color: var(--color-accent-hover);
+}
+
+.admission-process__link:hover i {
+  transform: translateX(4px);
 }
 
 .admission-process__link:focus-visible {
-    outline: 3px solid var(--color-accent-outline);
-    outline-offset: 4px;
-    border-radius: var(--radius-sm);
-    background-color: var(--color-hover-background);
-    box-shadow: 0 0 0 3px var(--color-focus-ring);
+  outline: 3px solid var(--color-accent-outline);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-hover-background);
+  box-shadow: 0 0 0 3px var(--color-focus-ring);
 }
 
 .admission-process__steps {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-md);
-    margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: 1.5rem;
 }
 
 .admission-process__step {
-    position: relative;
-    display: flex;
-    align-items: flex-start;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
 }
 
 .admission-process__step::after {
-    content: "";
-    position: absolute;
-    top: 2.75rem;
-    left: 1rem;
-    width: 2px;
-    height: calc(100% - 2.5rem);
-    background-color: var(--color-accent);
+  content: "";
+  position: absolute;
+  top: 2.75rem;
+  left: 1rem;
+  width: 2px;
+  height: calc(100% - 2.5rem);
+  background-color: var(--color-accent);
 }
 
 .admission-process__step:last-child::after {
-    display: none;
+  display: none;
 }
 
 .admission-process__step-number {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 2rem;
-    aspect-ratio: 1;
-    margin-top: 0.25rem;
-    margin-right: 2.5rem;
-    flex-shrink: 0;
-    font-size: 0.875rem;
-    font-weight: 700;
-    color: var(--color-text-inverse);
-    background-color: var(--color-accent);
-    border-radius: var(--radius-circle);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  aspect-ratio: 1;
+  margin-top: 0.25rem;
+  margin-right: 2.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-text-inverse);
+  background-color: var(--color-accent);
+  border-radius: var(--radius-circle);
 }
 
 .admission-process__step-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-right: 0.75rem;
-    width: 2.75rem;
-    aspect-ratio: 1;
-    flex-shrink: 0;
-    border-radius: var(--radius-circle);
-    background-color: var(--color-surface-alt);
-    box-shadow: var(--shadow-sm);
-}
-
-.admission-process__step-icon i {
-    font-size: 1.25rem;
-    color: var(--color-text-primary);
-}
-
-.admission-process__step-icon {
-    transition: transform 0.3s ease,
-        box-shadow 0.3s ease;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.75rem;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  border-radius: var(--radius-circle);
+  background-color: var(--color-surface-alt);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .admission-process__step-icon:hover {
-    transform: translateY(-0.25rem);
-    box-shadow: var(--shadow-md);
+  transform: translateY(-0.25rem);
+  box-shadow: var(--shadow-md);
+}
+
+.admission-process__step-icon i {
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
 }
 
 .admission-process__step-content {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-xs);
-    flex: 1;
-    min-width: 0;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
 }
 
 .admission-process__step-title {
-    font-size: 1.125rem;
-    font-weight: 600;
-    line-height: 1.2;
-    color: var(--color-text-primary);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text-primary);
 }
 
 .admission-process__step-description {
-    font-size: 0.9rem;
-    color: var(--color-text-secondary);
-    line-height: 1.5;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
 }
 
 .admission-process__step-link {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-xs);
-    color: var(--color-accent);
-    font-size: 0.9rem;
-    font-weight: 600;
-    transition: color 0.3s ease;
-}
-
-.admission-process__step-link:focus-visible {
-    outline: 3px solid var(--color-accent-outline);
-    outline-offset: 4px;
-    border-radius: var(--radius-sm);
-    background-color: var(--color-hover-background);
-    box-shadow: 0 0 0 3px var(--color-focus-ring);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
 }
 
 .admission-process__step-link:hover {
-    color: var(--color-accent-hover);
+  color: var(--color-accent-hover);
+}
+
+.admission-process__step-link:focus-visible {
+  outline: 3px solid var(--color-accent-outline);
+  outline-offset: 4px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-hover-background);
+  box-shadow: 0 0 0 3px var(--color-focus-ring);
 }
 
 .admission-process__step-link i {
-    font-size: 0.875rem;
-    transition:
-        transform 0.3s ease,
-        color 0.3s ease;
+  font-size: 0.875rem;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
 }
 
-.admission-process__link:hover i,
 .admission-process__step-link:hover i {
-    color: var(--color-accent-hover);
-    transform: translateX(4px);
+  transform: translateX(4px);
 }
 
 .admission-process__cta {
-    margin-top: 1.25rem;
-    display: flex;
-    justify-content: center;
+  display: flex;
+  justify-content: center;
+  margin-top: 1.25rem;
 }
 
 .admission-process__cta-button {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-xs);
-    font-weight: 600;
-    padding: 0.875rem 1.25rem;
-    border-radius: var(--radius-full);
-    background-color: var(--color-accent);
-    color: var(--color-text-inverse);
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        background-color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-weight: 600;
+  padding: 0.875rem 1.25rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent);
+  color: var(--color-text-inverse);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .admission-process__cta-button:hover {
-    transform: translateY(-2px);
-    background-color: var(--color-accent-hover);
-    box-shadow: var(--shadow-button);
+  transform: translateY(-2px);
+  background-color: var(--color-accent-hover);
+  box-shadow: var(--shadow-button);
+}
+
+.admission-process__cta-button:active {
+  transform: translateY(0);
 }
 
 .admission-process__cta-button:focus-visible {
-    outline: 3px solid var(--color-accent);
-    outline-offset: 2px;
-    color: var(--color-text-inverse);
-    background-color: var(--color-accent);
-    box-shadow: 0 0 0 4px var(--color-focus-ring-strong);
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+  color: var(--color-text-inverse);
+  background-color: var(--color-accent-hover);
+  box-shadow: 0 0 0 4px var(--color-focus-ring-strong);
 }
 
+.admission-process__cta-button i {
+  transition: transform 0.3s ease;
+}
+
+.admission-process__cta-button:hover i {
+  transform: scale(1.15);
+}
 
 /* ==========================================================================
    Tablet Admission Process
    ========================================================================== */
 @media (min-width: 768px) {
-    .admission-process__steps {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-    }
+  .admission-process__steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-    .admission-process__step::after {
-        display: none;
-    }
+  .admission-process__step {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-sm);
+    margin-top: 0.5rem;
+    padding: 1.5rem;
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-md);
+  }
 
-    .admission-process__step {
-        position: relative;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: var(--space-sm);
-        margin-top: 0.5rem;
-        padding: 1.5rem;
-        border-radius: var(--radius-lg);
-        background-color: var(--color-surface);
-        box-shadow: var(--shadow-md);
-    }
+  .admission-process__step::after {
+    display: none;
+  }
 
-    .admission-process__step-number {
-        position: absolute;
-        top: -1rem;
-        left: 50%;
-        transform: translateX(-50%);
-        margin-right: 0;
-    }
+  .admission-process__step-number {
+    position: absolute;
+    top: -1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-right: 0;
+  }
 
-    .admission-process__step-icon {
-        margin-top: 0.5rem;
-        margin-left: 0.75rem;
-    }
+  .admission-process__step-icon {
+    margin-top: 0.5rem;
+    margin-left: 0.75rem;
+  }
 
-    .admission-process__step-content {
-        flex: 1;
-        align-items: center;
-        gap: var(--space-xs);
-        height: 100%;
-    }
+  .admission-process__step-content {
+    flex: 1;
+    align-items: center;
+  }
 
-    .admission-process__step-link {
-        margin-top: auto;
-    }
+  .admission-process__step-link {
+    margin-top: auto;
+  }
 
-    .admission-process__cta {
-        margin-top: 2rem;
-    }
+  .admission-process__cta {
+    margin-top: 2rem;
+  }
 
-    .admission-process__cta-button {
-        padding: 1rem 1.75rem;
-    }
+  .admission-process__cta-button {
+    padding: 1rem 1.75rem;
+  }
 }
 
 @media (min-width: 912px) {
-    .admission-process__header {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: flex-end;
-    }
+  .admission-process__header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
 }
-
 
 /* ==========================================================================
    Desktop Admission Process
    ========================================================================== */
 @media (min-width: 1024px) {
-    .admission-process__steps {
-        grid-template-columns: repeat(4, 1fr);
-        margin-top: 2rem;
-    }
+  .admission-process__steps {
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 2rem;
+  }
 
-    .admission-process__step {
-        position: relative;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        padding: 1.5rem;
-    }
+  .admission-process__step {
+    padding: 1.5rem 0.75rem;
+  }
 
-    .admission-process__step-number {
-        position: absolute;
-        top: -1rem;
-        left: 50%;
-        transform: translateX(-50%);
-    }
+  .admission-process__step-icon {
+    box-shadow: var(--shadow-md);
+  }
 
-    .admission-process__step::after {
-        display: none;
-    }
+  .admission-process__step-content {
+    gap: var(--space-sm);
+  }
 
-    .admission-process__step-content {
-        align-items: center;
-        flex: initial;
-        height: 100%;
-        gap: var(--space-sm);
-    }
+  .admission-process__step-title {
+    font-size: 1rem;
+  }
 
-    .admission-process__step-icon {
-        box-shadow: var(--shadow-md);
-    }
+  .admission-process__step-description {
+    font-size: 0.875rem;
+    text-wrap: balance;
+  }
 
-    .admission-process__step-title {
-        font-size: 1rem;
-    }
-
-    .admission-process__step-description {
-        font-size: 0.875rem;
-        text-wrap: balance;
-    }
-
-    .admission-process__step-link {
-        margin-top: auto;
-    }
-
-    .admission-process__cta {
-        margin-top: 1.5rem;
-    }
+  .admission-process__cta {
+    margin-top: 1.5rem;
+  }
 }
