@@ -39,6 +39,10 @@
   --space-xl: 1.5rem; /* 24px - Extra Large */
   --space-2xl: 2rem; /* 32px - Extra Extra Large */
   --space-3xl: 3rem; /* 48px - Triple Extra Large */
+  /* Section Spacing */
+  --section-spacing-mobile: 2rem;
+  --section-spacing-tablet: 2.5rem;
+  --section-spacing-desktop: 3rem;
 
   /* Border Radius */
   --radius-sm: 0.5rem; /* 8px  - Small */
@@ -68,23 +72,19 @@
   --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
   --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
   --shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.18);
+  /* Card Shadows */
+  --shadow-card: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --shadow-card-hover: 0 6px 12px rgba(15, 23, 42, 0.08);
 
   --shadow-overlay: 0 10px 25px rgba(15, 23, 42, 0.2);
-  --shadow-layered:
-    0 8px 16px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
-  --shadow-media:
-    0 20px 40px rgba(15, 23, 42, 0.18), -16px 0 32px rgba(15, 23, 42, 0.12);
+  --shadow-layered: 0 8px 16px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-media: 0 20px 40px rgba(15, 23, 42, 0.18), -16px 0 32px rgba(15, 23, 42, 0.12);
   --shadow-button: 0 10px 20px rgba(21, 94, 117, 0.18);
 
   /* Decorative */
   --color-overlay-dark: rgba(15, 23, 42, 0.3);
   --color-accent-glow: rgba(21, 94, 117, 0.12);
   --color-pagination-bullet: rgba(255, 255, 255, 0.4);
-
-  /* Section Spacing */
-  --section-spacing-mobile: 2rem;
-  --section-spacing-tablet: 2.5rem;
-  --section-spacing-desktop: 3rem;
 
   /* Hero */
   --hero-background: #111827;
@@ -111,7 +111,7 @@
 /* =============================================================================
    Dark Theme Overrides
    ============================================================================= */
-[data-theme="dark"] {
+[data-theme='dark'] {
   /* Brand */
   --color-accent: #14532d;
   --color-accent-hover: #166534;
@@ -143,6 +143,10 @@
   --color-focus-ring: rgba(21, 94, 117, 0.35);
   --color-focus-ring-strong: rgba(21, 94, 117, 0.5);
   --color-hover-background: rgba(255, 255, 255, 0.06);
+
+  /* Shadows */
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 6px 12px rgba(0, 0, 0, 0.3);
 
   /* Hero */
   --hero-background: var(--color-background);
