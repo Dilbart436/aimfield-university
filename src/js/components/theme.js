@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 
 /**
  * Theme Component
@@ -21,8 +21,8 @@
 // Constants
 // ------------------------------------------------------------------------
 const THEME = {
-  LIGHT: "light",
-  DARK: "dark",
+  LIGHT: 'light',
+  DARK: 'dark',
 };
 
 // ------------------------------------------------------------------------
@@ -38,8 +38,8 @@ export function initTheme() {
   // DOM Elements
   // --------------------------------------------------------------------
   const themeElements = {
-    toggleButtons: document.querySelectorAll(".js-theme-toggle"),
-    icons: document.querySelectorAll(".nav__theme-icon"),
+    toggleButtons: document.querySelectorAll('.js-theme-toggle'),
+    icons: document.querySelectorAll('.nav__theme-icon'),
   };
 
   // --------------------------------------------------------------------
@@ -58,9 +58,7 @@ export function initTheme() {
   // Resolve Valid Theme
   // --------------------------------------------------------------------
   const selectedTheme =
-    storedTheme === THEME.LIGHT || storedTheme === THEME.DARK
-      ? storedTheme
-      : THEME.LIGHT;
+    storedTheme === THEME.LIGHT || storedTheme === THEME.DARK ? storedTheme : THEME.LIGHT;
 
   // --------------------------------------------------------------------
   // Apply Theme
@@ -71,7 +69,7 @@ export function initTheme() {
   // Event Listeners
   // --------------------------------------------------------------------
   themeElements.toggleButtons.forEach((button) => {
-    button.addEventListener("click", () => {
+    button.addEventListener('click', () => {
       switchTheme(themeElements);
     });
   });
@@ -100,17 +98,14 @@ function updateThemeButton(themeElements, selectedTheme) {
   const isDarkTheme = selectedTheme === THEME.DARK;
 
   themeElements.toggleButtons.forEach((button) => {
-    button.setAttribute(
-      "aria-label",
-      isDarkTheme ? "Switch to light mode" : "Switch to dark mode",
-    );
+    button.setAttribute('aria-label', isDarkTheme ? 'Switch to light mode' : 'Switch to dark mode');
 
-    button.setAttribute("aria-pressed", String(isDarkTheme));
+    button.setAttribute('aria-pressed', String(isDarkTheme));
   });
 
   themeElements.icons.forEach((icon) => {
-    icon.classList.toggle("fa-moon", !isDarkTheme);
-    icon.classList.toggle("fa-circle-half-stroke", isDarkTheme);
+    icon.classList.toggle('fa-moon', !isDarkTheme);
+    icon.classList.toggle('fa-circle-half-stroke', isDarkTheme);
   });
 }
 
@@ -118,9 +113,9 @@ function updateThemeButton(themeElements, selectedTheme) {
 // Utilities
 // ------------------------------------------------------------------------
 function loadSavedTheme() {
-  return localStorage.getItem("theme");
+  return localStorage.getItem('theme');
 }
 
 function saveTheme(theme) {
-  localStorage.setItem("theme", theme);
+  localStorage.setItem('theme', theme);
 }

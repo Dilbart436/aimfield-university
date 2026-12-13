@@ -1,8 +1,8 @@
-import { defineConfig } from "vite";
-import { readdirSync } from "node:fs";
-import { relative, resolve } from "node:path";
+import { defineConfig } from 'vite';
+import { readdirSync } from 'node:fs';
+import { relative, resolve } from 'node:path';
 
-function getHtmlEntries(rootDir = ".") {
+function getHtmlEntries(rootDir = '.') {
   const entries = {};
 
   function walk(directory) {
@@ -14,11 +14,7 @@ function getHtmlEntries(rootDir = ".") {
       const fullPath = resolve(directory, item.name);
 
       if (item.isDirectory()) {
-        if (
-          item.name === "dist" ||
-          item.name === "node_modules" ||
-          item.name === ".git"
-        ) {
+        if (item.name === 'dist' || item.name === 'node_modules' || item.name === '.git') {
           continue;
         }
 
@@ -26,14 +22,14 @@ function getHtmlEntries(rootDir = ".") {
         continue;
       }
 
-      if (item.name !== "index.html") {
+      if (item.name !== 'index.html') {
         continue;
       }
 
       const key =
         relative(resolve(rootDir), fullPath)
-          .replace(/\\/g, "/")
-          .replace(/\/index\.html$/, "") || "index";
+          .replace(/\\/g, '/')
+          .replace(/\/index\.html$/, '') || 'index';
 
       entries[key] = fullPath;
     }
@@ -45,7 +41,7 @@ function getHtmlEntries(rootDir = ".") {
 }
 
 export default defineConfig(({ mode }) => ({
-  base: mode === "production" ? "/aimfield-university/" : "/",
+  base: mode === 'production' ? '/aimfield-university/' : '/',
 
   build: {
     rollupOptions: {

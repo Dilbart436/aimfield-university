@@ -8,24 +8,24 @@ This project is being developed to practice professional frontend development wo
 
 ## Tech Stack
 
-* HTML5
-* CSS
-* Vanilla JavaScript
-* Vite
-* Swiper.js
+- HTML5
+- CSS
+- Vanilla JavaScript
+- Vite
+- Swiper.js
 
 ---
 
 ## Development Principles
 
-* Mobile-First Development
-* Semantic HTML Structure
-* BEM Naming Convention
-* Responsive Design
-* Reusable Components
-* Accessibility-Aware Development
-* Scalable CSS Architecture
-* Performance-Conscious Implementation
+- Mobile-First Development
+- Semantic HTML Structure
+- BEM Naming Convention
+- Responsive Design
+- Reusable Components
+- Accessibility-Aware Development
+- Scalable CSS Architecture
+- Performance-Conscious Implementation
 
 ---
 
@@ -33,36 +33,36 @@ This project is being developed to practice professional frontend development wo
 
 ### Navigation
 
-* Responsive Navbar
-* Mobile Navigation Menu
-* Tablet Navigation Menu
-* Multi-Level Mega Menu System
+- Responsive Navbar
+- Mobile Navigation Menu
+- Tablet Navigation Menu
+- Multi-Level Mega Menu System
 
 ### Hero Section
 
-* Swiper.js Hero Slider
-* Responsive Layout
-* Call-to-Action Buttons
+- Swiper.js Hero Slider
+- Responsive Layout
+- Call-to-Action Buttons
 
 ### Search Section
 
-* Program Search Interface
-* Category Filter Pills
+- Program Search Interface
+- Category Filter Pills
 
 ### Featured Programs
 
-* Reusable Program Cards
-* Responsive Grid Layout
+- Reusable Program Cards
+- Responsive Grid Layout
 
 ### Campus Life
 
-* Interactive Campus Showcase
-* Responsive Card Layout
+- Interactive Campus Showcase
+- Responsive Card Layout
 
 ### Admission Process
 
-* Step-by-Step Admission Flow
-* Responsive Information Cards
+- Step-by-Step Admission Flow
+- Responsive Information Cards
 
 ---
 
@@ -70,25 +70,25 @@ This project is being developed to practice professional frontend development wo
 
 ### Completed
 
-* Responsive Navbar
-* Mobile Mega Menu
-* Tablet Mega Menu
-* Hero Section
-* Search Section
-* Featured Programs Section
-* Campus Life Section
-* Admission Process Section
+- Responsive Navbar
+- Mobile Mega Menu
+- Tablet Mega Menu
+- Hero Section
+- Search Section
+- Featured Programs Section
+- Campus Life Section
+- Admission Process Section
 
 ### Currently Building
 
-* Desktop Mega Menu System
+- Desktop Mega Menu System
 
 ### Upcoming
 
-* Additional University Sections
-* Accessibility Improvements
-* Performance Optimization
-* Final Production Polish
+- Additional University Sections
+- Accessibility Improvements
+- Performance Optimization
+- Final Production Polish
 
 ---
 
@@ -159,14 +159,14 @@ npm run preview
 
 This project is focused on improving skills in:
 
-* Semantic HTML
-* Modern CSS Architecture
-* Responsive Web Design
-* Vanilla JavaScript
-* Frontend Project Organization
-* Git and GitHub Workflow
-* Accessibility Best Practices
-* AI-Assisted Development
+- Semantic HTML
+- Modern CSS Architecture
+- Responsive Web Design
+- Vanilla JavaScript
+- Frontend Project Organization
+- Git and GitHub Workflow
+- Accessibility Best Practices
+- AI-Assisted Development
 
 ---
 

@@ -1,4 +1,4 @@
-import { getUrl } from "../utils/url.js";
+import { getUrl } from '../utils/url.js';
 
 const headerMarkup = `
       <div class="container">
@@ -26,7 +26,7 @@ const headerMarkup = `
             <ul class="nav__list" id="primary-navigation">
 
                <li class="nav__item">
-                  <a class="nav__link" href="${getUrl("pages/about/")}">About</a>
+                  <a class="nav__link" href="${getUrl('pages/about/')}">About</a>
                </li>
                <!-- Departments -->
                <li class="nav__item nav__item--mega">
@@ -49,37 +49,37 @@ const headerMarkup = `
                               <ul class="mega-menu__list">
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/departments/science/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/departments/science/')}">
                                        Science
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/departments/arts/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/departments/arts/')}">
                                        Arts
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/departments/commerce/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/departments/commerce/')}">
                                        Commerce
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/departments/engineering/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/departments/engineering/')}">
                                        Engineering
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/departments/medical/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/departments/medical/')}">
                                        Medical
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/departments/law/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/departments/law/')}">
                                        Law
                                     </a>
                                  </li>
@@ -87,7 +87,7 @@ const headerMarkup = `
                               </ul>
                            </div>
 
-                           <a class="mega-menu__cta" href="${getUrl("pages/departments/")}">
+                           <a class="mega-menu__cta" href="${getUrl('pages/departments/')}">
                               <span>View All Departments</span>
                               <i class="fa-solid fa-arrow-right  mega-menu__cta-icon" aria-hidden="true">
                               </i>
@@ -107,7 +107,7 @@ const headerMarkup = `
                               Discover undergraduate and postgraduate opportunities across multiple disciplines.
                            </p>
 
-                           <a class="mega-menu__action" href="${getUrl("pages/departments/")}">
+                           <a class="mega-menu__action" href="${getUrl('pages/departments/')}">
                               <span>Learn More</span>
                               <i class="fa-solid fa-arrow-right mega-menu__action-icon" aria-hidden="true">
                               </i>
@@ -137,38 +137,38 @@ const headerMarkup = `
 
                               <ul class="mega-menu__list">
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/campus-life/clubs/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/campus-life/clubs/')}">
                                        Clubs
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/campus-life/events/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/campus-life/events/')}">
                                        Events
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/campus-life/sports/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/campus-life/sports/')}">
                                        Sports
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/campus-life/hostels/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/campus-life/hostels/')}">
                                        Hostels
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/campus-life/gallery/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/campus-life/gallery/')}">
                                        Gallery
                                     </a>
                                  </li>
                               </ul>
                            </div>
 
-                           <a class="mega-menu__cta" href="${getUrl("pages/campus-life/")}">
+                           <a class="mega-menu__cta" href="${getUrl('pages/campus-life/')}">
                               <span>Explore Campus Life</span>
                               <i class="fa-solid fa-arrow-right  mega-menu__cta-icon" aria-hidden="true"></i>
                            </a>
@@ -189,7 +189,7 @@ const headerMarkup = `
                               academics.
                            </p>
 
-                           <a class="mega-menu__action" href="${getUrl("pages/campus-life/")}">
+                           <a class="mega-menu__action" href="${getUrl('pages/campus-life/')}">
                               <span>Discover More</span>
                               <i class="fa-solid fa-arrow-right mega-menu__action-icon" aria-hidden="true">
                               </i>
@@ -221,31 +221,31 @@ const headerMarkup = `
                               <ul class="mega-menu__list">
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/admissions/apply-online/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/admissions/apply-online/')}">
                                        Apply Online
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/admissions/eligibility-criteria/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/admissions/eligibility-criteria/')}">
                                        Eligibility Criteria
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/admissions/fee-structure/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/admissions/fee-structure/')}">
                                        Fee Structure
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/admissions/scholarships/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/admissions/scholarships/')}">
                                        Scholarships
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/admissions/important-dates/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/admissions/important-dates/')}">
                                        Important Dates
                                     </a>
                                  </li>
@@ -254,7 +254,7 @@ const headerMarkup = `
 
                            </div>
 
-                           <a class="mega-menu__cta" href="${getUrl("pages/admissions/")}">
+                           <a class="mega-menu__cta" href="${getUrl('pages/admissions/')}">
                               <span>Start Your Application</span>
                               <i class="fa-solid fa-arrow-right  mega-menu__cta-icon" aria-hidden="true"></i>
                            </a>
@@ -275,7 +275,7 @@ const headerMarkup = `
                               postgraduate programs.
                            </p>
 
-                           <a class="mega-menu__action" href="${getUrl("pages/admissions/")}">
+                           <a class="mega-menu__action" href="${getUrl('pages/admissions/')}">
                               <span>Apply Now</span>
                               <i class="fa-solid fa-arrow-right mega-menu__action-icon" aria-hidden="true"></i>
                            </a>
@@ -305,31 +305,31 @@ const headerMarkup = `
 
                               <ul class="mega-menu__list">
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/news/university-news/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/news/university-news/')}">
                                        University News
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/news/events-and-seminars/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/news/events-and-seminars/')}">
                                        Events & Seminars
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/news/research-highlights/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/news/research-highlights/')}">
                                        Research Highlights
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/news/student-stories/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/news/student-stories/')}">
                                        Student Stories
                                     </a>
                                  </li>
 
                                  <li class="mega-menu__item">
-                                    <a class="mega-menu__link" href="${getUrl("pages/news/press-releases/")}">
+                                    <a class="mega-menu__link" href="${getUrl('pages/news/press-releases/')}">
                                        Press Releases
                                     </a>
                                  </li>
@@ -338,7 +338,7 @@ const headerMarkup = `
 
                            </div>
 
-                           <a class="mega-menu__cta" href="${getUrl("pages/news/")}">
+                           <a class="mega-menu__cta" href="${getUrl('pages/news/')}">
                               <span>View All News</span>
                               <i class="fa-solid fa-arrow-right  mega-menu__cta-icon" aria-hidden="true"></i>
                            </a>
@@ -359,7 +359,7 @@ const headerMarkup = `
                               community.
                            </p>
 
-                           <a class="mega-menu__action" href="${getUrl("pages/news/")}">
+                           <a class="mega-menu__action" href="${getUrl('pages/news/')}">
                               <span>Read Latest News</span>
                               <i class="fa-solid fa-arrow-right mega-menu__action-icon" aria-hidden="true"></i>
                            </a>
@@ -373,7 +373,7 @@ const headerMarkup = `
                </li>
 
                <li class="nav__item">
-                  <a class="nav__link" href="${getUrl("pages/contact/")}">Contact</a>
+                  <a class="nav__link" href="${getUrl('pages/contact/')}">Contact</a>
                </li>
                <!-- Preferences -->
                <li class="nav__item nav__item--preferences">
@@ -428,7 +428,7 @@ const headerMarkup = `
       </div> `;
 
 export function renderHeader() {
-  const headerElement = document.querySelector("#site-header");
+  const headerElement = document.querySelector('#site-header');
 
   if (!headerElement) {
     return;
@@ -443,5 +443,5 @@ export function renderHeader() {
     return;
   }
 
-  headerElement.insertAdjacentHTML("afterbegin", headerMarkup);
+  headerElement.insertAdjacentHTML('afterbegin', headerMarkup);
 }

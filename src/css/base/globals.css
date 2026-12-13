@@ -1,39 +1,39 @@
 html {
-    height: 100%;
+  height: 100%;
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    background-color: var(--color-background);
-    color: var(--color-text-primary);
-    transition:
-        background-color 0.3s ease,
-        color 0.3s ease;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 main {
-    flex: 1;
+  flex: 1;
 }
 
 a {
-    color: inherit;
-    text-decoration: none;
+  color: inherit;
+  text-decoration: none;
 }
 
 li {
-    list-style: none;
+  list-style: none;
 }
 
 img {
-    max-width: 100%;
-    display: block;
+  max-width: 100%;
+  display: block;
 }
 
 /* --------------------------------------------------------------------------
    Global State Classes
    -------------------------------------------------------------------------- */
 .body--no-scroll {
-    overflow: hidden;
+  overflow: hidden;
 }

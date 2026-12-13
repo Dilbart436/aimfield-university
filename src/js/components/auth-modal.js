@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 
 /**
  * Authentication Modal Component
@@ -24,19 +24,19 @@
 // ------------------------------------------------------------------------
 const AUTH_MODES = {
   signin: {
-    title: "Welcome Back",
-    description: "Sign in to continue your learning journey.",
-    submitButton: "Sign In",
+    title: 'Welcome Back',
+    description: 'Sign in to continue your learning journey.',
+    submitButton: 'Sign In',
     switchText: "Don't have an account?",
-    toggleButton: "Create an account",
+    toggleButton: 'Create an account',
     forgotPassword: true,
   },
   signup: {
-    title: "Create Your Account",
-    description: "Join AIMFIELD University and start your learning journey.",
-    submitButton: "Create Account",
-    switchText: "Already have an account?",
-    toggleButton: "Sign In",
+    title: 'Create Your Account',
+    description: 'Join AIMFIELD University and start your learning journey.',
+    submitButton: 'Create Account',
+    switchText: 'Already have an account?',
+    toggleButton: 'Sign In',
     forgotPassword: false,
   },
 };
@@ -53,30 +53,30 @@ export function initAuthModal() {
   // --------------------------------------------------------------------
   // DOM Elements
   // --------------------------------------------------------------------
-  const authModal = document.querySelector(".js-auth-modal");
+  const authModal = document.querySelector('.js-auth-modal');
 
   const authElements = {
     // Modal Controls
-    authTriggers: document.querySelectorAll(".js-auth-trigger"),
-    closeButton: document.querySelector(".js-auth-close"),
-    overlay: document.querySelector(".js-auth-overlay"),
+    authTriggers: document.querySelectorAll('.js-auth-trigger'),
+    closeButton: document.querySelector('.js-auth-close'),
+    overlay: document.querySelector('.js-auth-overlay'),
     // Form
-    authForm: document.querySelector(".js-auth-form"),
-    emailInput: document.querySelector(".js-email-input"),
-    passwordInput: document.querySelector(".js-password-input"),
-    passwordToggle: document.querySelector(".js-password-toggle"),
-    passwordIcon: document.querySelector(".js-password-toggle i"),
+    authForm: document.querySelector('.js-auth-form'),
+    emailInput: document.querySelector('.js-email-input'),
+    passwordInput: document.querySelector('.js-password-input'),
+    passwordToggle: document.querySelector('.js-password-toggle'),
+    passwordIcon: document.querySelector('.js-password-toggle i'),
     // Actions
-    forgotPasswordLink: document.querySelector(".js-forgot-password"),
-    modeToggle: document.querySelector(".js-mode-toggle"),
+    forgotPasswordLink: document.querySelector('.js-forgot-password'),
+    modeToggle: document.querySelector('.js-mode-toggle'),
     // Dynamic Content
-    authTitle: document.querySelector(".js-auth-title"),
-    authDescription: document.querySelector(".js-auth-description"),
-    authSubmit: document.querySelector(".js-auth-submit"),
-    authSwitchText: document.querySelector(".js-auth-switch-text"),
+    authTitle: document.querySelector('.js-auth-title'),
+    authDescription: document.querySelector('.js-auth-description'),
+    authSubmit: document.querySelector('.js-auth-submit'),
+    authSwitchText: document.querySelector('.js-auth-switch-text'),
     // Errors
-    emailError: document.querySelector(".js-email-error"),
-    passwordError: document.querySelector(".js-password-error"),
+    emailError: document.querySelector('.js-email-error'),
+    passwordError: document.querySelector('.js-password-error'),
   };
 
   // --------------------------------------------------------------------
@@ -90,45 +90,45 @@ export function initAuthModal() {
   // Event Listeners
   // --------------------------------------------------------------------
   authElements.authTriggers.forEach((trigger) => {
-    trigger.addEventListener("click", () => {
+    trigger.addEventListener('click', () => {
       activeTrigger = trigger;
 
-      document.dispatchEvent(new CustomEvent("auth-modal:opening"));
+      document.dispatchEvent(new CustomEvent('auth-modal:opening'));
 
       openModal(authModal, authElements);
     });
   });
 
-  authElements.closeButton.addEventListener("click", () => {
+  authElements.closeButton.addEventListener('click', () => {
     closeModal(authModal);
   });
 
-  authElements.overlay.addEventListener("click", () => {
+  authElements.overlay.addEventListener('click', () => {
     closeModal(authModal);
   });
 
-  document.addEventListener("keydown", (event) => {
+  document.addEventListener('keydown', (event) => {
     handleKeyDown(event, authModal);
   });
 
-  authElements.passwordToggle.addEventListener("click", () => {
+  authElements.passwordToggle.addEventListener('click', () => {
     togglePasswordVisibility(authElements);
   });
 
-  authElements.modeToggle.addEventListener("click", () => {
+  authElements.modeToggle.addEventListener('click', () => {
     handleModeToggle(authElements);
   });
 
-  authElements.authForm.addEventListener("submit", (event) => {
+  authElements.authForm.addEventListener('submit', (event) => {
     handleFormSubmit(event, authElements);
   });
 
-  authElements.emailInput.addEventListener("input", () => {
-    clearFieldError("email", authElements);
+  authElements.emailInput.addEventListener('input', () => {
+    clearFieldError('email', authElements);
   });
 
-  authElements.passwordInput.addEventListener("input", () => {
-    clearFieldError("password", authElements);
+  authElements.passwordInput.addEventListener('input', () => {
+    clearFieldError('password', authElements);
   });
 }
 
@@ -136,27 +136,27 @@ export function initAuthModal() {
 // Private Helper Functions
 // ------------------------------------------------------------------------
 function openModal(authModal, authElements) {
-  authModal.classList.add("auth-modal--open");
-  document.body.classList.add("body--no-scroll");
+  authModal.classList.add('auth-modal--open');
+  document.body.classList.add('body--no-scroll');
 
-  updateAuthMode("signin", authElements);
+  updateAuthMode('signin', authElements);
 
   authElements.emailInput.focus();
 }
 
 function closeModal(authModal) {
-  if (!authModal.classList.contains("auth-modal--open")) {
+  if (!authModal.classList.contains('auth-modal--open')) {
     return;
   }
 
-  authModal.classList.remove("auth-modal--open");
-  document.body.classList.remove("body--no-scroll");
+  authModal.classList.remove('auth-modal--open');
+  document.body.classList.remove('body--no-scroll');
 
   if (activeTrigger) {
-    const isMobileNavTrigger = activeTrigger.closest(".nav__list");
+    const isMobileNavTrigger = activeTrigger.closest('.nav__list');
 
     if (isMobileNavTrigger) {
-      document.querySelector(".js-nav-toggle")?.focus();
+      document.querySelector('.js-nav-toggle')?.focus();
     } else {
       activeTrigger.focus();
     }
@@ -166,12 +166,12 @@ function closeModal(authModal) {
 }
 
 function handleKeyDown(event, authModal) {
-  if (event.key === "Escape") {
+  if (event.key === 'Escape') {
     closeModal(authModal);
     return;
   }
 
-  if (event.key === "Tab") {
+  if (event.key === 'Tab') {
     trapFocus(event, authModal);
   }
 }
@@ -185,17 +185,17 @@ function updateAuthMode(mode, authElements) {
   authElements.modeToggle.textContent = authMode.toggleButton;
 
   if (authMode.forgotPassword) {
-    authElements.forgotPasswordLink.classList.remove("is-hidden");
+    authElements.forgotPasswordLink.classList.remove('is-hidden');
   } else {
-    authElements.forgotPasswordLink.classList.add("is-hidden");
+    authElements.forgotPasswordLink.classList.add('is-hidden');
   }
 
-  if (mode === "signin") {
-    authElements.modeToggle.dataset.mode = "signup";
+  if (mode === 'signin') {
+    authElements.modeToggle.dataset.mode = 'signup';
     return;
   }
 
-  authElements.modeToggle.dataset.mode = "signin";
+  authElements.modeToggle.dataset.mode = 'signin';
 }
 
 function handleModeToggle(authElements) {
@@ -205,20 +205,20 @@ function handleModeToggle(authElements) {
 }
 
 function togglePasswordVisibility(authElements) {
-  const isPasswordHidden = authElements.passwordInput.type === "password";
+  const isPasswordHidden = authElements.passwordInput.type === 'password';
 
   if (isPasswordHidden) {
-    authElements.passwordInput.type = "text";
-    authElements.passwordToggle.setAttribute("aria-label", "Hide password");
-    authElements.passwordToggle.setAttribute("aria-pressed", "true");
-    authElements.passwordIcon.classList.replace("fa-eye", "fa-eye-slash");
+    authElements.passwordInput.type = 'text';
+    authElements.passwordToggle.setAttribute('aria-label', 'Hide password');
+    authElements.passwordToggle.setAttribute('aria-pressed', 'true');
+    authElements.passwordIcon.classList.replace('fa-eye', 'fa-eye-slash');
     return;
   }
 
-  authElements.passwordInput.type = "password";
-  authElements.passwordToggle.setAttribute("aria-label", "Show password");
-  authElements.passwordToggle.setAttribute("aria-pressed", "false");
-  authElements.passwordIcon.classList.replace("fa-eye-slash", "fa-eye");
+  authElements.passwordInput.type = 'password';
+  authElements.passwordToggle.setAttribute('aria-label', 'Show password');
+  authElements.passwordToggle.setAttribute('aria-pressed', 'false');
+  authElements.passwordIcon.classList.replace('fa-eye-slash', 'fa-eye');
 }
 
 function handleFormSubmit(event, authElements) {
@@ -247,76 +247,74 @@ function handleFormSubmit(event, authElements) {
  */
 function validateForm(email, password) {
   // Email Validation
-  if (email === "") {
+  if (email === '') {
     return {
       isValid: false,
-      field: "email",
-      message: "Email is required",
+      field: 'email',
+      message: 'Email is required',
     };
   }
 
-  if (!email.includes("@")) {
+  if (!email.includes('@')) {
     return {
       isValid: false,
-      field: "email",
-      message: "Please enter a valid email address.",
+      field: 'email',
+      message: 'Please enter a valid email address.',
     };
   }
 
   // Password Validation
-  if (password === "") {
+  if (password === '') {
     return {
       isValid: false,
-      field: "password",
-      message: "Password is required",
+      field: 'password',
+      message: 'Password is required',
     };
   }
 
   if (password.length < 8) {
     return {
       isValid: false,
-      field: "password",
-      message: "Password must be at least 8 characters.",
+      field: 'password',
+      message: 'Password must be at least 8 characters.',
     };
   }
 
   return {
     isValid: true,
     field: null,
-    message: "",
+    message: '',
   };
 }
 
 function clearValidationErrors(authElements) {
-  authElements.emailError.textContent = "";
-  authElements.passwordError.textContent = "";
+  authElements.emailError.textContent = '';
+  authElements.passwordError.textContent = '';
 }
 
 function showValidationError(validation, authElements) {
-  if (validation.field === "email") {
+  if (validation.field === 'email') {
     authElements.emailError.textContent = validation.message;
   }
 
-  if (validation.field === "password") {
+  if (validation.field === 'password') {
     authElements.passwordError.textContent = validation.message;
   }
 }
 
 function clearFieldError(field, authElements) {
-  if (field === "email") {
-    authElements.emailError.textContent = "";
+  if (field === 'email') {
+    authElements.emailError.textContent = '';
   }
 
-  if (field === "password") {
-    authElements.passwordError.textContent = "";
+  if (field === 'password') {
+    authElements.passwordError.textContent = '';
   }
 }
 
 function trapFocus(event, authModal) {
   // Get focusable elements inside the modal.
-  const focusableElements = authModal.querySelectorAll(
-    "button, input, a[href]",
-  );
+  const focusableElements = authModal.querySelectorAll('button, input, a[href]');
   const firstFocusableElement = focusableElements[0];
   const lastFocusableElement = focusableElements[focusableElements.length - 1];
 
@@ -325,11 +323,7 @@ function trapFocus(event, authModal) {
     firstFocusableElement.focus();
   }
 
-  if (
-    event.key === "Tab" &&
-    event.shiftKey &&
-    document.activeElement === firstFocusableElement
-  ) {
+  if (event.key === 'Tab' && event.shiftKey && document.activeElement === firstFocusableElement) {
     event.preventDefault();
     lastFocusableElement.focus();
   }

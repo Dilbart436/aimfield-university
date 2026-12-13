@@ -10,9 +10,9 @@
  * - GitHub Pages deployment
  */
 
-export function getUrl(path = "") {
-  const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-  const normalizedPath = path.trim().replace(/^\/+/, "");
+export function getUrl(path = '') {
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const normalizedPath = path.trim().replace(/^\/+/, '');
 
   return normalizedPath ? `${base}/${normalizedPath}` : `${base}/`;
 }

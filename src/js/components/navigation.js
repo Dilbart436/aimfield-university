@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 
 /**
  * Navigation Component
@@ -24,44 +24,40 @@ export function initNavigation() {
   // DOM Elements
   // -----------------------------------------------------------------------
   const navigation = {
-    header: document.querySelector(".header"),
-    navToggleButton: document.querySelector(".js-nav-toggle"),
-    navList: document.querySelector(".nav__list"),
-    navToggleIcon: document.querySelector(".nav__toggle-icon"),
-    navLinks: document.querySelectorAll(".nav__link"),
+    header: document.querySelector('.header'),
+    navToggleButton: document.querySelector('.js-nav-toggle'),
+    navList: document.querySelector('.nav__list'),
+    navToggleIcon: document.querySelector('.nav__toggle-icon'),
+    navLinks: document.querySelectorAll('.nav__link'),
   };
 
   // -----------------------------------------------------------------------
   // Guard Clause
   // -----------------------------------------------------------------------
-  if (
-    !navigation.navToggleButton ||
-    !navigation.navList ||
-    !navigation.navToggleIcon
-  ) {
+  if (!navigation.navToggleButton || !navigation.navList || !navigation.navToggleIcon) {
     return;
   }
 
   // -----------------------------------------------------------------------
   // Event Listeners
   // -----------------------------------------------------------------------
-  navigation.navToggleButton.addEventListener("click", () => {
+  navigation.navToggleButton.addEventListener('click', () => {
     toggleNavigation(navigation);
   });
 
   navigation.navLinks.forEach((navLink) => {
-    navLink.addEventListener("click", () => {
+    navLink.addEventListener('click', () => {
       closeNavigation(navigation);
     });
   });
 
-  document.addEventListener("click", (event) => {
+  document.addEventListener('click', (event) => {
     if (!isClickInsideNavigation(event)) {
       closeNavigation(navigation);
     }
   });
 
-  document.addEventListener("auth-modal:opening", () => {
+  document.addEventListener('auth-modal:opening', () => {
     closeNavigation(navigation);
   });
 
@@ -76,11 +72,11 @@ export function initNavigation() {
 // Private Helper Functions
 // ---------------------------------------------------------------------------
 function toggleNavigation(navigation) {
-  navigation.navList.classList.toggle("nav__list--active");
+  navigation.navList.classList.toggle('nav__list--active');
 
   const isOpen = isNavigationOpen(navigation);
 
-  document.body.classList.toggle("body--no-scroll", isOpen);
+  document.body.classList.toggle('body--no-scroll', isOpen);
 
   if (!isOpen) {
     resetMegaMenus(navigation);
@@ -90,9 +86,9 @@ function toggleNavigation(navigation) {
 }
 
 function closeNavigation(navigation) {
-  navigation.navList.classList.remove("nav__list--active");
+  navigation.navList.classList.remove('nav__list--active');
 
-  document.body.classList.remove("body--no-scroll");
+  document.body.classList.remove('body--no-scroll');
 
   resetMegaMenus(navigation);
 
@@ -100,15 +96,15 @@ function closeNavigation(navigation) {
 }
 
 function resetMegaMenus(navigation) {
-  const megaMenuItems = navigation.navList.querySelectorAll(".nav__item--mega");
+  const megaMenuItems = navigation.navList.querySelectorAll('.nav__item--mega');
 
   megaMenuItems.forEach((megaMenuItem) => {
-    megaMenuItem.classList.remove("nav__item--mega-active");
+    megaMenuItem.classList.remove('nav__item--mega-active');
 
-    const trigger = megaMenuItem.querySelector(".nav__trigger");
+    const trigger = megaMenuItem.querySelector('.nav__trigger');
 
     if (trigger) {
-      trigger.setAttribute("aria-expanded", "false");
+      trigger.setAttribute('aria-expanded', 'false');
     }
   });
 }
@@ -116,30 +112,27 @@ function resetMegaMenus(navigation) {
 function updateNavigationToggleButton(navigation) {
   const isOpen = isNavigationOpen(navigation);
 
-  navigation.navToggleButton.setAttribute("aria-expanded", isOpen);
-  navigation.navToggleButton.setAttribute(
-    "aria-label",
-    isOpen ? "Close menu" : "Open menu",
-  );
-  navigation.navToggleIcon.classList.toggle("fa-bars", !isOpen);
-  navigation.navToggleIcon.classList.toggle("fa-xmark", isOpen);
+  navigation.navToggleButton.setAttribute('aria-expanded', isOpen);
+  navigation.navToggleButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  navigation.navToggleIcon.classList.toggle('fa-bars', !isOpen);
+  navigation.navToggleIcon.classList.toggle('fa-xmark', isOpen);
 }
 
 function isNavigationOpen(navigation) {
-  return navigation.navList.classList.contains("nav__list--active");
+  return navigation.navList.classList.contains('nav__list--active');
 }
 
 function initNavigationResize(navigation) {
-  const desktopBreakpoint = window.matchMedia("(min-width: 1024px)");
+  const desktopBreakpoint = window.matchMedia('(min-width: 1024px)');
 
-  desktopBreakpoint.addEventListener("change", () => {
-    navigation.navList.classList.add("nav__list--no-transition");
+  desktopBreakpoint.addEventListener('change', () => {
+    navigation.navList.classList.add('nav__list--no-transition');
 
     // Force the browser to apply the transition override.
     navigation.navList.offsetHeight;
 
     requestAnimationFrame(() => {
-      navigation.navList.classList.remove("nav__list--no-transition");
+      navigation.navList.classList.remove('nav__list--no-transition');
     });
 
     if (!desktopBreakpoint.matches) {
@@ -158,13 +151,13 @@ function initHeaderScroll(navigation) {
   const scrollThreshold = 8;
 
   window.addEventListener(
-    "scroll",
+    'scroll',
     () => {
       const currentScrollY = window.scrollY;
 
       // Always show the header at the top.
       if (currentScrollY <= 0) {
-        navigation.header.classList.remove("header--hidden");
+        navigation.header.classList.remove('header--hidden');
         lastScrollY = currentScrollY;
         return;
       }
@@ -176,18 +169,18 @@ function initHeaderScroll(navigation) {
 
       // Keep the header visible while the mobile menu is open.
       if (isNavigationOpen(navigation)) {
-        navigation.header.classList.remove("header--hidden");
+        navigation.header.classList.remove('header--hidden');
       } else if (currentScrollY > lastScrollY) {
         // Scrolling down: hide the header.
-        navigation.header.classList.add("header--hidden");
+        navigation.header.classList.add('header--hidden');
       } else {
         // Scrolling up: show the header.
-        navigation.header.classList.remove("header--hidden");
+        navigation.header.classList.remove('header--hidden');
       }
 
       lastScrollY = currentScrollY;
     },
-    { passive: true },
+    { passive: true }
   );
 }
 
@@ -195,5 +188,5 @@ function initHeaderScroll(navigation) {
 // Utilities
 // ---------------------------------------------------------------------------
 function isClickInsideNavigation(event) {
-  return event.target.closest(".nav");
+  return event.target.closest('.nav');
 }

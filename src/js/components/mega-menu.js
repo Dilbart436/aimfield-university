@@ -1,4 +1,4 @@
-"use strict";
+'use strict';
 
 /**
  * Mega Menu Component
@@ -27,17 +27,15 @@ export function initMegaMenu() {
   // DOM Elements
   // --------------------------------------------------------------------
   const megaMenu = {
-    megaItems: document.querySelectorAll(".nav__item--mega"),
-    nav: document.querySelector(".nav"),
-    standardItems: document.querySelectorAll(
-      ".nav__item:not(.nav__item--mega)",
-    ),
+    megaItems: document.querySelectorAll('.nav__item--mega'),
+    nav: document.querySelector('.nav'),
+    standardItems: document.querySelectorAll('.nav__item:not(.nav__item--mega)'),
   };
 
   // --------------------------------------------------------------------
   // State
   // --------------------------------------------------------------------
-  const isDesktop = window.matchMedia("(min-width: 1024px)");
+  const isDesktop = window.matchMedia('(min-width: 1024px)');
   let closeTimer = null;
 
   // --------------------------------------------------------------------
@@ -51,14 +49,14 @@ export function initMegaMenu() {
   // Event Listeners
   // --------------------------------------------------------------------
   megaMenu.megaItems.forEach((megaMenuItem) => {
-    const trigger = megaMenuItem.querySelector(".nav__trigger");
-    const menu = megaMenuItem.querySelector(".mega-menu");
+    const trigger = megaMenuItem.querySelector('.nav__trigger');
+    const menu = megaMenuItem.querySelector('.mega-menu');
 
     if (!trigger || !menu) {
       return;
     }
 
-    trigger.addEventListener("click", () => {
+    trigger.addEventListener('click', () => {
       const isOpen = isMegaMenuOpen(megaMenuItem);
 
       if (isOpen) {
@@ -68,7 +66,7 @@ export function initMegaMenu() {
       openMegaMenu(megaMenuItem);
     });
 
-    megaMenuItem.addEventListener("mouseenter", () => {
+    megaMenuItem.addEventListener('mouseenter', () => {
       if (!isDesktop.matches) {
         return;
       }
@@ -78,7 +76,7 @@ export function initMegaMenu() {
   });
 
   megaMenu.standardItems.forEach((navItem) => {
-    navItem.addEventListener("mouseenter", () => {
+    navItem.addEventListener('mouseenter', () => {
       if (!isDesktop.matches) {
         return;
       }
@@ -87,7 +85,7 @@ export function initMegaMenu() {
     });
   });
 
-  megaMenu.nav.addEventListener("mouseleave", () => {
+  megaMenu.nav.addEventListener('mouseleave', () => {
     if (!isDesktop.matches) {
       return;
     }
@@ -96,20 +94,20 @@ export function initMegaMenu() {
     }, 200);
   });
 
-  document.addEventListener("click", (event) => {
+  document.addEventListener('click', (event) => {
     if (!isClickInsideNavigation(event)) {
       closeActiveMegaMenu();
     }
   });
 
-  document.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape") {
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') {
       return;
     }
     closeActiveMegaMenu();
   });
 
-  isDesktop.addEventListener("change", (event) => {
+  isDesktop.addEventListener('change', (event) => {
     if (event.matches) {
       return;
     }
@@ -125,7 +123,7 @@ function openMegaMenu(megaMenuItem) {
     return;
   }
   closeActiveMegaMenu();
-  megaMenuItem.classList.add("nav__item--mega-active");
+  megaMenuItem.classList.add('nav__item--mega-active');
   updateMegaMenuTrigger(megaMenuItem);
 }
 
@@ -133,26 +131,26 @@ function closeMegaMenu(megaMenuItem) {
   if (!megaMenuItem) {
     return;
   }
-  megaMenuItem.classList.remove("nav__item--mega-active");
+  megaMenuItem.classList.remove('nav__item--mega-active');
   updateMegaMenuTrigger(megaMenuItem);
 }
 
 function updateMegaMenuTrigger(megaMenuItem) {
-  const trigger = megaMenuItem.querySelector(".nav__trigger");
+  const trigger = megaMenuItem.querySelector('.nav__trigger');
 
   if (!trigger) {
     return;
   }
   const isOpen = isMegaMenuOpen(megaMenuItem);
-  trigger.setAttribute("aria-expanded", isOpen);
+  trigger.setAttribute('aria-expanded', isOpen);
 }
 
 function isMegaMenuOpen(megaMenuItem) {
-  return megaMenuItem.classList.contains("nav__item--mega-active");
+  return megaMenuItem.classList.contains('nav__item--mega-active');
 }
 
 function closeActiveMegaMenu() {
-  const activeMegaMenuItem = document.querySelector(".nav__item--mega-active");
+  const activeMegaMenuItem = document.querySelector('.nav__item--mega-active');
 
   if (!activeMegaMenuItem) {
     return;
@@ -164,5 +162,5 @@ function closeActiveMegaMenu() {
 // Utilities
 // ------------------------------------------------------------------------
 function isClickInsideNavigation(event) {
-  return event.target.closest(".nav");
+  return event.target.closest('.nav');
 }
